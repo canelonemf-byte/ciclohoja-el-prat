@@ -1,0 +1,551 @@
+{
+ "version": "1.2c",
+ "coeficientes": {
+  "caida_t_ha": [
+   1.2,
+   2.6,
+   4.0
+  ],
+  "caida_techo_bernal_t_ha": 5.626,
+  "pinea_t_ha": [
+   1.21,
+   2.13
+  ],
+  "humedad_base_humeda": [
+   0.234,
+   0.3515,
+   0.469
+  ],
+  "f_recogible_supuesto": [
+   0.5,
+   0.7,
+   0.9
+  ]
+ },
+ "umbrales_equilibrio_t": {
+  "modelo_original_A_ce95": 63.0102,
+  "modelo_original_B_ce95": 48.8659,
+  "hoja_compost_ecoparc51.4_ce95": 608.0708,
+  "hoja_compost_amb32.74_ce95": 198.5201,
+  "modelo_original_A_ce32.74": 123.6409,
+  "modelo_original_B_ce32.74": 78.8539,
+  "hoja_compost_ecoparc51.4_ce32.74": "sin equilibrio",
+  "hoja_compost_amb32.74_ce32.74": "sin equilibrio",
+  "modelo_original_A_ce0": 250.2855,
+  "modelo_original_B_ce0": 116.4254,
+  "hoja_compost_ecoparc51.4_ce0": "sin equilibrio",
+  "hoja_compost_amb32.74_ce0": "sin equilibrio"
+ },
+ "nota_umbrales": "Escenario BASE: coste incremental de personal = 0 (D1). Con personal valorado el equilibrio sube (ver resultados.json).",
+ "escenarios_recogible": {
+  "viario_chm3m": {
+   "descripcion": "copa CHM >= 3 m sobre viario (semianchura ×1)",
+   "copa_ha": 10.1351,
+   "extremos_combinados_t": {
+    "minimo": 7.9387,
+    "puntos_medios": 28.4439,
+    "maximo": 68.7124
+   },
+   "mc_triangular": {
+    "n": 1000000,
+    "semilla": 20261122,
+    "media": 28.5875,
+    "P5": 17.0801,
+    "P50": 28.1327,
+    "P95": 41.7002,
+    "P_mayor_que_equilibrio": {
+     "modelo_original_A_ce95": 0.0,
+     "modelo_original_B_ce95": 0.0063,
+     "hoja_compost_ecoparc51.4_ce95": 0.0,
+     "hoja_compost_amb32.74_ce95": 0.0,
+     "modelo_original_A_ce32.74": 0.0,
+     "modelo_original_B_ce32.74": 0.0,
+     "hoja_compost_ecoparc51.4_ce32.74": 0.0,
+     "hoja_compost_amb32.74_ce32.74": 0.0,
+     "modelo_original_A_ce0": 0.0,
+     "modelo_original_B_ce0": 0.0,
+     "hoja_compost_ecoparc51.4_ce0": 0.0,
+     "hoja_compost_amb32.74_ce0": 0.0
+    },
+    "P_mayor_300t": 0.0
+   },
+   "mc_uniforme": {
+    "n": 1000000,
+    "semilla": 20261122,
+    "media": 28.7443,
+    "P5": 14.0422,
+    "P50": 28.0357,
+    "P95": 46.4291,
+    "P_mayor_que_equilibrio": {
+     "modelo_original_A_ce95": 0.0001,
+     "modelo_original_B_ce95": 0.0298,
+     "hoja_compost_ecoparc51.4_ce95": 0.0,
+     "hoja_compost_amb32.74_ce95": 0.0,
+     "modelo_original_A_ce32.74": 0.0,
+     "modelo_original_B_ce32.74": 0.0,
+     "hoja_compost_ecoparc51.4_ce32.74": 0.0,
+     "hoja_compost_amb32.74_ce32.74": 0.0,
+     "modelo_original_A_ce0": 0.0,
+     "modelo_original_B_ce0": 0.0,
+     "hoja_compost_ecoparc51.4_ce0": 0.0,
+     "hoja_compost_amb32.74_ce0": 0.0
+    },
+    "P_mayor_300t": 0.0
+   },
+   "mc_triangular_techo_bernal": {
+    "n": 1000000,
+    "semilla": 20261122,
+    "media": 37.5239,
+    "P5": 19.9717,
+    "P50": 36.9,
+    "P95": 57.2706,
+    "P_mayor_que_equilibrio": {
+     "modelo_original_A_ce95": 0.0178,
+     "modelo_original_B_ce95": 0.1624,
+     "hoja_compost_ecoparc51.4_ce95": 0.0,
+     "hoja_compost_amb32.74_ce95": 0.0,
+     "modelo_original_A_ce32.74": 0.0,
+     "modelo_original_B_ce32.74": 0.0002,
+     "hoja_compost_ecoparc51.4_ce32.74": 0.0,
+     "hoja_compost_amb32.74_ce32.74": 0.0,
+     "modelo_original_A_ce0": 0.0,
+     "modelo_original_B_ce0": 0.0,
+     "hoja_compost_ecoparc51.4_ce0": 0.0,
+     "hoja_compost_amb32.74_ce0": 0.0
+    },
+    "P_mayor_300t": 0.0
+   }
+  },
+  "viario_chm3m_franja_estrecha": {
+   "descripcion": "idem, semianchura ×0,67",
+   "copa_ha": 7.2237,
+   "extremos_combinados_t": {
+    "minimo": 5.6582,
+    "puntos_medios": 20.2731,
+    "maximo": 48.9742
+   },
+   "mc_triangular": {
+    "n": 1000000,
+    "semilla": 20261122,
+    "media": 20.3755,
+    "P5": 12.1737,
+    "P50": 20.0513,
+    "P95": 29.7215,
+    "P_mayor_que_equilibrio": {
+     "modelo_original_A_ce95": 0.0,
+     "modelo_original_B_ce95": 0.0,
+     "hoja_compost_ecoparc51.4_ce95": 0.0,
+     "hoja_compost_amb32.74_ce95": 0.0,
+     "modelo_original_A_ce32.74": 0.0,
+     "modelo_original_B_ce32.74": 0.0,
+     "hoja_compost_ecoparc51.4_ce32.74": 0.0,
+     "hoja_compost_amb32.74_ce32.74": 0.0,
+     "modelo_original_A_ce0": 0.0,
+     "modelo_original_B_ce0": 0.0,
+     "hoja_compost_ecoparc51.4_ce0": 0.0,
+     "hoja_compost_amb32.74_ce0": 0.0
+    },
+    "P_mayor_300t": 0.0
+   },
+   "mc_uniforme": {
+    "n": 1000000,
+    "semilla": 20261122,
+    "media": 20.4872,
+    "P5": 10.0085,
+    "P50": 19.9822,
+    "P95": 33.0919,
+    "P_mayor_que_equilibrio": {
+     "modelo_original_A_ce95": 0.0,
+     "modelo_original_B_ce95": 0.0,
+     "hoja_compost_ecoparc51.4_ce95": 0.0,
+     "hoja_compost_amb32.74_ce95": 0.0,
+     "modelo_original_A_ce32.74": 0.0,
+     "modelo_original_B_ce32.74": 0.0,
+     "hoja_compost_ecoparc51.4_ce32.74": 0.0,
+     "hoja_compost_amb32.74_ce32.74": 0.0,
+     "modelo_original_A_ce0": 0.0,
+     "modelo_original_B_ce0": 0.0,
+     "hoja_compost_ecoparc51.4_ce0": 0.0,
+     "hoja_compost_amb32.74_ce0": 0.0
+    },
+    "P_mayor_300t": 0.0
+   },
+   "mc_triangular_techo_bernal": {
+    "n": 1000000,
+    "semilla": 20261122,
+    "media": 26.7448,
+    "P5": 14.2346,
+    "P50": 26.3002,
+    "P95": 40.8191,
+    "P_mayor_que_equilibrio": {
+     "modelo_original_A_ce95": 0.0,
+     "modelo_original_B_ce95": 0.0052,
+     "hoja_compost_ecoparc51.4_ce95": 0.0,
+     "hoja_compost_amb32.74_ce95": 0.0,
+     "modelo_original_A_ce32.74": 0.0,
+     "modelo_original_B_ce32.74": 0.0,
+     "hoja_compost_ecoparc51.4_ce32.74": 0.0,
+     "hoja_compost_amb32.74_ce32.74": 0.0,
+     "modelo_original_A_ce0": 0.0,
+     "modelo_original_B_ce0": 0.0,
+     "hoja_compost_ecoparc51.4_ce0": 0.0,
+     "hoja_compost_amb32.74_ce0": 0.0
+    },
+    "P_mayor_300t": 0.0
+   }
+  },
+  "viario_chm3m_franja_ancha": {
+   "descripcion": "idem, semianchura ×1,5",
+   "copa_ha": 14.254,
+   "extremos_combinados_t": {
+    "minimo": 11.165,
+    "puntos_medios": 40.0035,
+    "maximo": 96.6373
+   },
+   "mc_triangular": {
+    "n": 1000000,
+    "semilla": 20261122,
+    "media": 40.2056,
+    "P5": 24.0215,
+    "P50": 39.5659,
+    "P95": 58.6474,
+    "P_mayor_que_equilibrio": {
+     "modelo_original_A_ce95": 0.0225,
+     "modelo_original_B_ce95": 0.2047,
+     "hoja_compost_ecoparc51.4_ce95": 0.0,
+     "hoja_compost_amb32.74_ce95": 0.0,
+     "modelo_original_A_ce32.74": 0.0,
+     "modelo_original_B_ce32.74": 0.0003,
+     "hoja_compost_ecoparc51.4_ce32.74": 0.0,
+     "hoja_compost_amb32.74_ce32.74": 0.0,
+     "modelo_original_A_ce0": 0.0,
+     "modelo_original_B_ce0": 0.0,
+     "hoja_compost_ecoparc51.4_ce0": 0.0,
+     "hoja_compost_amb32.74_ce0": 0.0
+    },
+    "P_mayor_300t": 0.0
+   },
+   "mc_uniforme": {
+    "n": 1000000,
+    "semilla": 20261122,
+    "media": 40.426,
+    "P5": 19.749,
+    "P50": 39.4295,
+    "P95": 65.298,
+    "P_mayor_que_equilibrio": {
+     "modelo_original_A_ce95": 0.0682,
+     "modelo_original_B_ce95": 0.2853,
+     "hoja_compost_ecoparc51.4_ce95": 0.0,
+     "hoja_compost_amb32.74_ce95": 0.0,
+     "modelo_original_A_ce32.74": 0.0,
+     "modelo_original_B_ce32.74": 0.0041,
+     "hoja_compost_ecoparc51.4_ce32.74": 0.0,
+     "hoja_compost_amb32.74_ce32.74": 0.0,
+     "modelo_original_A_ce0": 0.0,
+     "modelo_original_B_ce0": 0.0,
+     "hoja_compost_ecoparc51.4_ce0": 0.0,
+     "hoja_compost_amb32.74_ce0": 0.0
+    },
+    "P_mayor_300t": 0.0
+   },
+   "mc_triangular_techo_bernal": {
+    "n": 1000000,
+    "semilla": 20261122,
+    "media": 52.7737,
+    "P5": 28.0882,
+    "P50": 51.8963,
+    "P95": 80.5455,
+    "P_mayor_que_equilibrio": {
+     "modelo_original_A_ce95": 0.2547,
+     "modelo_original_B_ce95": 0.5746,
+     "hoja_compost_ecoparc51.4_ce95": 0.0,
+     "hoja_compost_amb32.74_ce95": 0.0,
+     "modelo_original_A_ce32.74": 0.0,
+     "modelo_original_B_ce32.74": 0.0605,
+     "hoja_compost_ecoparc51.4_ce32.74": 0.0,
+     "hoja_compost_amb32.74_ce32.74": 0.0,
+     "modelo_original_A_ce0": 0.0,
+     "modelo_original_B_ce0": 0.0,
+     "hoja_compost_ecoparc51.4_ce0": 0.0,
+     "hoja_compost_amb32.74_ce0": 0.0
+    },
+    "P_mayor_300t": 0.0
+   }
+  },
+  "viario_chm2m": {
+   "descripcion": "copa CHM >= 2 m sobre viario (incluye árboles jóvenes y arbustos altos)",
+   "copa_ha": 14.6107,
+   "extremos_combinados_t": {
+    "minimo": 11.4444,
+    "puntos_medios": 41.0045,
+    "maximo": 99.0554
+   },
+   "mc_triangular": {
+    "n": 1000000,
+    "semilla": 20261122,
+    "media": 41.2116,
+    "P5": 24.6226,
+    "P50": 40.5559,
+    "P95": 60.1149,
+    "P_mayor_que_equilibrio": {
+     "modelo_original_A_ce95": 0.0301,
+     "modelo_original_B_ce95": 0.2348,
+     "hoja_compost_ecoparc51.4_ce95": 0.0,
+     "hoja_compost_amb32.74_ce95": 0.0,
+     "modelo_original_A_ce32.74": 0.0,
+     "modelo_original_B_ce32.74": 0.0006,
+     "hoja_compost_ecoparc51.4_ce32.74": 0.0,
+     "hoja_compost_amb32.74_ce32.74": 0.0,
+     "modelo_original_A_ce0": 0.0,
+     "modelo_original_B_ce0": 0.0,
+     "hoja_compost_ecoparc51.4_ce0": 0.0,
+     "hoja_compost_amb32.74_ce0": 0.0
+    },
+    "P_mayor_300t": 0.0
+   },
+   "mc_uniforme": {
+    "n": 1000000,
+    "semilla": 20261122,
+    "media": 41.4376,
+    "P5": 20.2431,
+    "P50": 40.4161,
+    "P95": 66.9319,
+    "P_mayor_que_equilibrio": {
+     "modelo_original_A_ce95": 0.0829,
+     "modelo_original_B_ce95": 0.3108,
+     "hoja_compost_ecoparc51.4_ce95": 0.0,
+     "hoja_compost_amb32.74_ce95": 0.0,
+     "modelo_original_A_ce32.74": 0.0,
+     "modelo_original_B_ce32.74": 0.0064,
+     "hoja_compost_ecoparc51.4_ce32.74": 0.0,
+     "hoja_compost_amb32.74_ce32.74": 0.0,
+     "modelo_original_A_ce0": 0.0,
+     "modelo_original_B_ce0": 0.0,
+     "hoja_compost_ecoparc51.4_ce0": 0.0,
+     "hoja_compost_amb32.74_ce0": 0.0
+    },
+    "P_mayor_300t": 0.0
+   },
+   "mc_triangular_techo_bernal": {
+    "n": 1000000,
+    "semilla": 20261122,
+    "media": 54.0942,
+    "P5": 28.7911,
+    "P50": 53.1949,
+    "P95": 82.5609,
+    "P_mayor_que_equilibrio": {
+     "modelo_original_A_ce95": 0.2841,
+     "modelo_original_B_ce95": 0.6035,
+     "hoja_compost_ecoparc51.4_ce95": 0.0,
+     "hoja_compost_amb32.74_ce95": 0.0,
+     "modelo_original_A_ce32.74": 0.0,
+     "modelo_original_B_ce32.74": 0.0747,
+     "hoja_compost_ecoparc51.4_ce32.74": 0.0,
+     "hoja_compost_amb32.74_ce32.74": 0.0,
+     "modelo_original_A_ce0": 0.0,
+     "modelo_original_B_ce0": 0.0001,
+     "hoja_compost_ecoparc51.4_ce0": 0.0,
+     "hoja_compost_amb32.74_ce0": 0.0
+    },
+    "P_mayor_300t": 0.0
+   }
+  },
+  "viario_chm2m_franja_ancha": {
+   "descripcion": "CHM >= 2 m, semianchura ×1,5 (cota alta de copa)",
+   "copa_ha": 20.4967,
+   "extremos_combinados_t": {
+    "minimo": 16.0548,
+    "puntos_medios": 57.5235,
+    "maximo": 138.9606
+   },
+   "mc_triangular": {
+    "n": 1000000,
+    "semilla": 20261122,
+    "media": 57.814,
+    "P5": 34.542,
+    "P50": 56.8942,
+    "P95": 84.3326,
+    "P_mayor_que_equilibrio": {
+     "modelo_original_A_ce95": 0.3494,
+     "modelo_original_B_ce95": 0.7027,
+     "hoja_compost_ecoparc51.4_ce95": 0.0,
+     "hoja_compost_amb32.74_ce95": 0.0,
+     "modelo_original_A_ce32.74": 0.0,
+     "modelo_original_B_ce32.74": 0.0923,
+     "hoja_compost_ecoparc51.4_ce32.74": 0.0,
+     "hoja_compost_amb32.74_ce32.74": 0.0,
+     "modelo_original_A_ce0": 0.0,
+     "modelo_original_B_ce0": 0.0001,
+     "hoja_compost_ecoparc51.4_ce0": 0.0,
+     "hoja_compost_amb32.74_ce0": 0.0
+    },
+    "P_mayor_300t": 0.0
+   },
+   "mc_uniforme": {
+    "n": 1000000,
+    "semilla": 20261122,
+    "media": 58.131,
+    "P5": 28.3982,
+    "P50": 56.698,
+    "P95": 93.8959,
+    "P_mayor_que_equilibrio": {
+     "modelo_original_A_ce95": 0.3971,
+     "modelo_original_B_ce95": 0.6282,
+     "hoja_compost_ecoparc51.4_ce95": 0.0,
+     "hoja_compost_amb32.74_ce95": 0.0,
+     "modelo_original_A_ce32.74": 0.0004,
+     "modelo_original_B_ce32.74": 0.1719,
+     "hoja_compost_ecoparc51.4_ce32.74": 0.0,
+     "hoja_compost_amb32.74_ce32.74": 0.0,
+     "modelo_original_A_ce0": 0.0,
+     "modelo_original_B_ce0": 0.0024,
+     "hoja_compost_ecoparc51.4_ce0": 0.0,
+     "hoja_compost_amb32.74_ce0": 0.0
+    },
+    "P_mayor_300t": 0.0
+   },
+   "mc_triangular_techo_bernal": {
+    "n": 1000000,
+    "semilla": 20261122,
+    "media": 75.8865,
+    "P5": 40.3898,
+    "P50": 74.6248,
+    "P95": 115.8212,
+    "P_mayor_que_equilibrio": {
+     "modelo_original_A_ce95": 0.6938,
+     "modelo_original_B_ce95": 0.8795,
+     "hoja_compost_ecoparc51.4_ce95": 0.0,
+     "hoja_compost_amb32.74_ce95": 0.0,
+     "modelo_original_A_ce32.74": 0.0255,
+     "modelo_original_B_ce32.74": 0.4289,
+     "hoja_compost_ecoparc51.4_ce32.74": 0.0,
+     "hoja_compost_amb32.74_ce32.74": 0.0,
+     "modelo_original_A_ce0": 0.0,
+     "modelo_original_B_ce0": 0.0476,
+     "hoja_compost_ecoparc51.4_ce0": 0.0,
+     "hoja_compost_amb32.74_ce0": 0.0
+    },
+    "P_mayor_300t": 0.0
+   }
+  }
+ },
+ "escenarios_por_arbol_ciudades": {
+  "ratio_directrius_9_hab": {
+   "arboles": 7177.6667,
+   "kg_por_arbol_rango": [
+    9.0244,
+    18.2927
+   ],
+   "extremos_t": {
+    "minimo": 64.7741,
+    "maximo": 131.2988
+   },
+   "madrid_13_6_kg_t": 97.5206,
+   "mc_uniforme": {
+    "n": 1000000,
+    "semilla": 20261122,
+    "media": 98.0119,
+    "P5": 68.105,
+    "P50": 97.996,
+    "P95": 127.9599,
+    "P_mayor_que_equilibrio": {
+     "modelo_original_A_ce95": 1.0,
+     "modelo_original_B_ce95": 1.0,
+     "hoja_compost_ecoparc51.4_ce95": 0.0,
+     "hoja_compost_amb32.74_ce95": 0.0,
+     "modelo_original_A_ce32.74": 0.1145,
+     "modelo_original_B_ce32.74": 0.7883,
+     "hoja_compost_ecoparc51.4_ce32.74": 0.0,
+     "hoja_compost_amb32.74_ce32.74": 0.0,
+     "modelo_original_A_ce0": 0.0,
+     "modelo_original_B_ce0": 0.2228,
+     "hoja_compost_ecoparc51.4_ce0": 0.0,
+     "hoja_compost_amb32.74_ce0": 0.0
+    },
+    "P_mayor_300t": 0.0
+   }
+  },
+  "osm_en_viario": {
+   "arboles": 9892,
+   "kg_por_arbol_rango": [
+    9.0244,
+    18.2927
+   ],
+   "extremos_t": {
+    "minimo": 89.2693,
+    "maximo": 180.9512
+   },
+   "madrid_13_6_kg_t": 134.3993,
+   "mc_uniforme": {
+    "n": 1000000,
+    "semilla": 20261122,
+    "media": 135.0765,
+    "P5": 93.8598,
+    "P50": 135.0546,
+    "P95": 176.3497,
+    "P_mayor_que_equilibrio": {
+     "modelo_original_A_ce95": 1.0,
+     "modelo_original_B_ce95": 1.0,
+     "hoja_compost_ecoparc51.4_ce95": 0.0,
+     "hoja_compost_amb32.74_ce95": 0.0,
+     "modelo_original_A_ce32.74": 0.6249,
+     "modelo_original_B_ce32.74": 1.0,
+     "hoja_compost_ecoparc51.4_ce32.74": 0.0,
+     "hoja_compost_amb32.74_ce32.74": 0.0,
+     "modelo_original_A_ce0": 0.0,
+     "modelo_original_B_ce0": 0.7038,
+     "hoja_compost_ecoparc51.4_ce0": 0.0,
+     "hoja_compost_amb32.74_ce0": 0.0
+    },
+    "P_mayor_300t": 0.0
+   }
+  }
+ },
+ "no_recogible_hoja_fresca_t": {
+  "parque": {
+   "copa_ha": 6.7253,
+   "bajo": 10.5357,
+   "alto": 50.6614
+  },
+  "otro_urbano": {
+   "copa_ha": 9.1582,
+   "bajo": 14.347,
+   "alto": 68.9881
+  },
+  "bosque_osm_coef_pinea": {
+   "copa_ha": 59.3374,
+   "bajo": 93.7314,
+   "alto": 238.0202
+  },
+  "otro_resto": {
+   "copa_ha": 39.0507,
+   "bajo": 61.176,
+   "alto": 294.1672
+  },
+  "nota": "Los bosques OSM (59,3 ha de copa >= 3 m) solo tienen leaf_type=needleleaved en 1,5 ha; el resto no está etiquetado (incluye pinares litorales y posibles riberas). Se usa el coeficiente de Pinus pinea como referencia, sin poder separar especies."
+ },
+ "copa_3m_por_categoria_ha": {
+  "bosque_aciculifolio": 1.5052,
+  "bosque_otro": 57.8322,
+  "viario": 10.1351,
+  "parque": 6.7253,
+  "otro_urbano": 9.1582,
+  "aeropuerto": 0.7448,
+  "otro_resto": 39.0507
+ },
+ "arboles_osm_por_categoria": {
+  "bosque_aciculifolio": 0,
+  "bosque_otro": 0,
+  "viario": 9892,
+  "parque": 3377,
+  "otro_urbano": 5620,
+  "aeropuerto": 0,
+  "otro_resto": 686
+ },
+ "por_arbol_para_300t": {
+  "arboles_urbanos_elprat_cat": 15000,
+  "kg_fresco_por_arbol": 20.0,
+  "arboles_osm_viario": 9892,
+  "kg_fresco_por_arbol_osm_viario": 30.3275
+ }
+}

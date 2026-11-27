@@ -1,0 +1,39 @@
+{
+  "pixel_m2_real": 0.8048,
+  "latitud_central": 41.3125,
+  "umbrales_m": {
+    "2": {
+      "municipio": 154.0,
+      "aeropuerto": 1.0,
+      "urbano": 32.6,
+      "resto": 120.4
+    },
+    "3": {
+      "municipio": 125.2,
+      "aeropuerto": 0.7,
+      "urbano": 22.3,
+      "resto": 102.2
+    },
+    "5": {
+      "municipio": 91.0,
+      "aeropuerto": 0.4,
+      "urbano": 12.4,
+      "resto": 78.1
+    }
+  },
+  "area_zona_ha": {
+    "municipio": 3376.0,
+    "aeropuerto": 781.4,
+    "urbano": 952.2,
+    "resto": 1642.5
+  },
+  "copas_detectadas_experimental": {
+    "total": 3921,
+    "por_zona": {
+      "resto": 3025,
+      "urbano": 862,
+      "aeropuerto": 34
+    },
+    "metodo": "máximos locales, gauss σ=1,5 px, ventana 7 px, altura ≥ 5 m"
+  }
+}

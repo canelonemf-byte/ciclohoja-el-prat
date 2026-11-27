@@ -1,0 +1,167 @@
+{
+ "fuente": "CHM Meta/WRI 1 m (CC BY 4.0) + OpenStreetMap (ODbL), consulta Overpass 22-11-2026",
+ "pixel_m2_real": 0.8048,
+ "semianchura_m_supuesto": {
+  "primary": 10,
+  "primary_link": 6,
+  "secondary": 9,
+  "secondary_link": 6,
+  "tertiary": 8,
+  "tertiary_link": 5,
+  "unclassified": 6,
+  "residential": 6,
+  "living_street": 5,
+  "pedestrian": 5,
+  "service": 3.5,
+  "footway": 2.5,
+  "cycleway": 2.5,
+  "steps": 2
+ },
+ "bosques_osm": {
+  "aciculifolio_ha_poligono": 2.19,
+  "otro_ha_poligono": 77.45
+ },
+ "por_factor": {
+  "0.67": {
+   "copa_2m_ha": {
+    "bosque_aciculifolio": 1.5677542845162207,
+    "bosque_otro": 60.91587696416232,
+    "viario": 10.498344524305454,
+    "parque": 8.96752875509096,
+    "otro_urbano": 16.6310233011423,
+    "aeropuerto": 1.043050319881666,
+    "otro_resto": 54.36367644382241
+   },
+   "copa_3m_ha": {
+    "bosque_aciculifolio": 1.5052243795283298,
+    "bosque_otro": 57.83219498304777,
+    "viario": 7.22369283336302,
+    "parque": 7.325495059630308,
+    "otro_urbano": 10.213781147166221,
+    "aeropuerto": 0.7448060111492029,
+    "otro_resto": 40.30627780357169
+   },
+   "copa_5m_ha": {
+    "bosque_aciculifolio": 1.384510277235104,
+    "bosque_otro": 52.324573827885246,
+    "viario": 3.8305803700368357,
+    "parque": 4.873952594191284,
+    "otro_urbano": 5.101297486843525,
+    "aeropuerto": 0.4459983699393714,
+    "otro_resto": 23.031767861138302
+   },
+   "arboles_osm_por_categoria": {
+    "bosque_aciculifolio": 0,
+    "bosque_otro": 0,
+    "viario": 6918,
+    "parque": 3814,
+    "otro_urbano": 7813,
+    "aeropuerto": 0,
+    "otro_resto": 1030
+   },
+   "area_categoria_ha": {
+    "bosque_aciculifolio": 2.190236672008288,
+    "bosque_otro": 77.44831708176515,
+    "viario": 310.94560514755176,
+    "parque": 44.044632599456506,
+    "otro_urbano": 737.6658524746268,
+    "aeropuerto": 781.3811770030275,
+    "otro_resto": 1422.3518144980526
+   }
+  },
+  "1.0": {
+   "copa_2m_ha": {
+    "bosque_aciculifolio": 1.5677542845162207,
+    "bosque_otro": 60.91587696416232,
+    "viario": 14.610671609094679,
+    "parque": 8.203167059370253,
+    "otro_urbano": 15.035102392757661,
+    "aeropuerto": 1.043050319881666,
+    "otro_resto": 52.611631963138535
+   },
+   "copa_3m_ha": {
+    "bosque_aciculifolio": 1.5052243795283298,
+    "bosque_otro": 57.83219498304777,
+    "viario": 10.135075552471038,
+    "parque": 6.725304543028389,
+    "otro_urbano": 9.158176560646062,
+    "aeropuerto": 0.7448060111492029,
+    "otro_resto": 39.05069018758575
+   },
+   "copa_5m_ha": {
+    "bosque_aciculifolio": 1.384510277235104,
+    "bosque_otro": 52.324573827885246,
+    "viario": 5.399058939166816,
+    "parque": 4.529997878723785,
+    "otro_urbano": 4.567258298298294,
+    "aeropuerto": 0.4459983699393714,
+    "otro_resto": 22.341283196021053
+   },
+   "arboles_osm_por_categoria": {
+    "bosque_aciculifolio": 0,
+    "bosque_otro": 0,
+    "viario": 9892,
+    "parque": 3377,
+    "otro_urbano": 5620,
+    "aeropuerto": 0,
+    "otro_resto": 686
+   },
+   "area_categoria_ha": {
+    "bosque_aciculifolio": 2.190236672008288,
+    "bosque_otro": 77.44831708176515,
+    "viario": 410.29878370751385,
+    "parque": 40.153131845795684,
+    "otro_urbano": 690.1860989042461,
+    "aeropuerto": 781.3811770030275,
+    "otro_resto": 1374.3698902621322
+   }
+  },
+  "1.5": {
+   "copa_2m_ha": {
+    "bosque_aciculifolio": 1.5677542845162207,
+    "bosque_otro": 60.91587696416232,
+    "viario": 20.496691236912365,
+    "parque": 6.999647459506794,
+    "otro_urbano": 12.987308361455378,
+    "aeropuerto": 1.043050319881666,
+    "otro_resto": 49.97692596648659
+   },
+   "copa_3m_ha": {
+    "bosque_aciculifolio": 1.5052243795283298,
+    "bosque_otro": 57.83219498304777,
+    "viario": 14.254001674852294,
+    "parque": 5.758304107591456,
+    "otro_urbano": 7.913533689934708,
+    "aeropuerto": 0.7448060111492029,
+    "otro_resto": 37.14340737135279
+   },
+   "copa_5m_ha": {
+    "bosque_aciculifolio": 1.384510277235104,
+    "bosque_otro": 52.324573827885246,
+    "viario": 7.631143166636756,
+    "parque": 3.966584925287203,
+    "otro_urbano": 3.9691601594694585,
+    "aeropuerto": 0.4459983699393714,
+    "otro_resto": 21.27071006081653
+   },
+   "arboles_osm_por_categoria": {
+    "bosque_aciculifolio": 0,
+    "bosque_otro": 0,
+    "viario": 12095,
+    "parque": 2570,
+    "otro_urbano": 4368,
+    "aeropuerto": 0,
+    "otro_resto": 542
+   },
+   "area_categoria_ha": {
+    "bosque_aciculifolio": 2.190236672008288,
+    "bosque_otro": 77.44831708176515,
+    "viario": 534.0830480023973,
+    "parque": 34.39651773563633,
+    "otro_urbano": 631.8868208213918,
+    "aeropuerto": 781.3811770030275,
+    "otro_resto": 1314.6415181602624
+   }
+  }
+ }
+}

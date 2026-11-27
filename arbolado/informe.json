@@ -1,0 +1,1247 @@
+{
+  "meta": {
+    "titulo": "CicloHOJA El Prat · Arbolado, copa, hoja caída y precios",
+    "autor": "Lázaro López Paz, El Prat de Llobregat, Barcelona, España + asistencia de IA",
+    "orcid": "0000-0001-8601-1963",
+    "fecha": "2026-11-22",
+    "version": "1.2c-arbolado (revisada)",
+    "naturaleza": "Propuesta ciudadana independiente. No es un documento del Ajuntament del Prat ni de ninguna administración; los organismos citados solo aparecen como fuentes o como partes a las que se propone o consulta.",
+    "licencias_datos": "OSM © colaboradores de OpenStreetMap (ODbL); ESA WorldCover y Meta/WRI CHM (CC BY 4.0)",
+    "derechos": "Texto original; sin texto de terceros copiado. Los datos se citan con su licencia."
+  },
+  "objetivo": "Estimar con datos abiertos cuántos árboles y cuánta copa hay en El Prat, cuánta hoja cae y se puede recoger, con precios reales, y montar un registro local de árboles y plantaciones.",
+  "datos_clave": {
+    "termino_municipal_ha_osm": 3371.1,
+    "arboles_urbanos_oficial": "más de 15.000 (A1); más de 7.000 solo en el núcleo urbano (A2)",
+    "inventario_oficial_abierto": "no publicado (39 conjuntos de El Prat en dadesobertes.seu-e.cat, ninguno de arbolado)",
+    "arboles_osm": {
+      "nodos_arbol": 19575,
+      "por_zona": {
+        "resto": 1636,
+        "urbano": 17939
+      },
+      "tree_row_ways": 23,
+      "con_especie": 55,
+      "con_fecha": 0
+    },
+    "arbolado_viario_estimado_por_ratio": {
+      "habitantes_2019": 64599,
+      "ratio_hab_arbol": 9,
+      "arboles_viarios": 7178
+    },
+    "especies": "sin recuento por especie publicado; plátano ≈ 1/4 del viario (A4); 80 especies en 2025 (A2)",
+    "copa_chm_1m_ha": {
+      "2m": {
+        "municipio": 154.0,
+        "aeropuerto": 1.0,
+        "urbano": 32.6,
+        "resto": 120.4
+      },
+      "3m": {
+        "municipio": 125.2,
+        "aeropuerto": 0.7,
+        "urbano": 22.3,
+        "resto": 102.2
+      },
+      "5m": {
+        "municipio": 91.0,
+        "aeropuerto": 0.4,
+        "urbano": 12.4,
+        "resto": 78.1
+      }
+    },
+    "copa_worldcover_ha": {
+      "2021": {
+        "municipio": 243.7,
+        "aeropuerto": 1.9,
+        "urbano": 28.2,
+        "resto": 213.7
+      },
+      "2020": {
+        "municipio": 116.0,
+        "aeropuerto": 0.4,
+        "urbano": 12.6,
+        "resto": 103.0
+      }
+    },
+    "validacion_chm_vs_osm": {
+      "urbano": {
+        "n": 17939,
+        "pct_ge_2m": 28.6,
+        "pct_ge_3m": 22.9,
+        "pct_ge_5m": 15.4,
+        "altura_mediana_m": 0.0
+      },
+      "resto": {
+        "n": 1636,
+        "pct_ge_2m": 39.7,
+        "pct_ge_3m": 31.6,
+        "pct_ge_5m": 17.6,
+        "altura_mediana_m": 0.0
+      }
+    },
+    "copas_detectadas_experimental": {
+      "total": 3921,
+      "por_zona": {
+        "resto": 3025,
+        "urbano": 862,
+        "aeropuerto": 34
+      },
+      "metodo": "máximos locales, gauss σ=1,5 px, ventana 7 px, altura ≥ 5 m"
+    },
+    "hoja_caida": {
+      "version": "1.2c",
+      "coeficientes": {
+        "caida_t_ha": [
+          1.2,
+          2.6,
+          4.0
+        ],
+        "caida_techo_bernal_t_ha": 5.626,
+        "pinea_t_ha": [
+          1.21,
+          2.13
+        ],
+        "humedad_base_humeda": [
+          0.234,
+          0.3515,
+          0.469
+        ],
+        "f_recogible_supuesto": [
+          0.5,
+          0.7,
+          0.9
+        ]
+      },
+      "umbrales_equilibrio_t": {
+        "modelo_original_A_ce95": 63.0102,
+        "modelo_original_B_ce95": 48.8659,
+        "hoja_compost_ecoparc51.4_ce95": 608.0708,
+        "hoja_compost_amb32.74_ce95": 198.5201,
+        "modelo_original_A_ce32.74": 123.6409,
+        "modelo_original_B_ce32.74": 78.8539,
+        "hoja_compost_ecoparc51.4_ce32.74": "sin equilibrio",
+        "hoja_compost_amb32.74_ce32.74": "sin equilibrio",
+        "modelo_original_A_ce0": 250.2855,
+        "modelo_original_B_ce0": 116.4254,
+        "hoja_compost_ecoparc51.4_ce0": "sin equilibrio",
+        "hoja_compost_amb32.74_ce0": "sin equilibrio"
+      },
+      "nota_umbrales": "Escenario BASE: coste incremental de personal = 0 (D1). Con personal valorado el equilibrio sube (ver resultados.json).",
+      "escenarios_recogible": {
+        "viario_chm3m": {
+          "descripcion": "copa CHM >= 3 m sobre viario (semianchura ×1)",
+          "copa_ha": 10.1351,
+          "extremos_combinados_t": {
+            "minimo": 7.9387,
+            "puntos_medios": 28.4439,
+            "maximo": 68.7124
+          },
+          "mc_triangular": {
+            "n": 1000000,
+            "semilla": 20261122,
+            "media": 28.5875,
+            "P5": 17.0801,
+            "P50": 28.1327,
+            "P95": 41.7002,
+            "P_mayor_que_equilibrio": {
+              "modelo_original_A_ce95": 0.0,
+              "modelo_original_B_ce95": 0.0063,
+              "hoja_compost_ecoparc51.4_ce95": 0.0,
+              "hoja_compost_amb32.74_ce95": 0.0,
+              "modelo_original_A_ce32.74": 0.0,
+              "modelo_original_B_ce32.74": 0.0,
+              "hoja_compost_ecoparc51.4_ce32.74": 0.0,
+              "hoja_compost_amb32.74_ce32.74": 0.0,
+              "modelo_original_A_ce0": 0.0,
+              "modelo_original_B_ce0": 0.0,
+              "hoja_compost_ecoparc51.4_ce0": 0.0,
+              "hoja_compost_amb32.74_ce0": 0.0
+            },
+            "P_mayor_300t": 0.0
+          },
+          "mc_uniforme": {
+            "n": 1000000,
+            "semilla": 20261122,
+            "media": 28.7443,
+            "P5": 14.0422,
+            "P50": 28.0357,
+            "P95": 46.4291,
+            "P_mayor_que_equilibrio": {
+              "modelo_original_A_ce95": 0.0001,
+              "modelo_original_B_ce95": 0.0298,
+              "hoja_compost_ecoparc51.4_ce95": 0.0,
+              "hoja_compost_amb32.74_ce95": 0.0,
+              "modelo_original_A_ce32.74": 0.0,
+              "modelo_original_B_ce32.74": 0.0,
+              "hoja_compost_ecoparc51.4_ce32.74": 0.0,
+              "hoja_compost_amb32.74_ce32.74": 0.0,
+              "modelo_original_A_ce0": 0.0,
+              "modelo_original_B_ce0": 0.0,
+              "hoja_compost_ecoparc51.4_ce0": 0.0,
+              "hoja_compost_amb32.74_ce0": 0.0
+            },
+            "P_mayor_300t": 0.0
+          },
+          "mc_triangular_techo_bernal": {
+            "n": 1000000,
+            "semilla": 20261122,
+            "media": 37.5239,
+            "P5": 19.9717,
+            "P50": 36.9,
+            "P95": 57.2706,
+            "P_mayor_que_equilibrio": {
+              "modelo_original_A_ce95": 0.0178,
+              "modelo_original_B_ce95": 0.1624,
+              "hoja_compost_ecoparc51.4_ce95": 0.0,
+              "hoja_compost_amb32.74_ce95": 0.0,
+              "modelo_original_A_ce32.74": 0.0,
+              "modelo_original_B_ce32.74": 0.0002,
+              "hoja_compost_ecoparc51.4_ce32.74": 0.0,
+              "hoja_compost_amb32.74_ce32.74": 0.0,
+              "modelo_original_A_ce0": 0.0,
+              "modelo_original_B_ce0": 0.0,
+              "hoja_compost_ecoparc51.4_ce0": 0.0,
+              "hoja_compost_amb32.74_ce0": 0.0
+            },
+            "P_mayor_300t": 0.0
+          }
+        },
+        "viario_chm3m_franja_estrecha": {
+          "descripcion": "idem, semianchura ×0,67",
+          "copa_ha": 7.2237,
+          "extremos_combinados_t": {
+            "minimo": 5.6582,
+            "puntos_medios": 20.2731,
+            "maximo": 48.9742
+          },
+          "mc_triangular": {
+            "n": 1000000,
+            "semilla": 20261122,
+            "media": 20.3755,
+            "P5": 12.1737,
+            "P50": 20.0513,
+            "P95": 29.7215,
+            "P_mayor_que_equilibrio": {
+              "modelo_original_A_ce95": 0.0,
+              "modelo_original_B_ce95": 0.0,
+              "hoja_compost_ecoparc51.4_ce95": 0.0,
+              "hoja_compost_amb32.74_ce95": 0.0,
+              "modelo_original_A_ce32.74": 0.0,
+              "modelo_original_B_ce32.74": 0.0,
+              "hoja_compost_ecoparc51.4_ce32.74": 0.0,
+              "hoja_compost_amb32.74_ce32.74": 0.0,
+              "modelo_original_A_ce0": 0.0,
+              "modelo_original_B_ce0": 0.0,
+              "hoja_compost_ecoparc51.4_ce0": 0.0,
+              "hoja_compost_amb32.74_ce0": 0.0
+            },
+            "P_mayor_300t": 0.0
+          },
+          "mc_uniforme": {
+            "n": 1000000,
+            "semilla": 20261122,
+            "media": 20.4872,
+            "P5": 10.0085,
+            "P50": 19.9822,
+            "P95": 33.0919,
+            "P_mayor_que_equilibrio": {
+              "modelo_original_A_ce95": 0.0,
+              "modelo_original_B_ce95": 0.0,
+              "hoja_compost_ecoparc51.4_ce95": 0.0,
+              "hoja_compost_amb32.74_ce95": 0.0,
+              "modelo_original_A_ce32.74": 0.0,
+              "modelo_original_B_ce32.74": 0.0,
+              "hoja_compost_ecoparc51.4_ce32.74": 0.0,
+              "hoja_compost_amb32.74_ce32.74": 0.0,
+              "modelo_original_A_ce0": 0.0,
+              "modelo_original_B_ce0": 0.0,
+              "hoja_compost_ecoparc51.4_ce0": 0.0,
+              "hoja_compost_amb32.74_ce0": 0.0
+            },
+            "P_mayor_300t": 0.0
+          },
+          "mc_triangular_techo_bernal": {
+            "n": 1000000,
+            "semilla": 20261122,
+            "media": 26.7448,
+            "P5": 14.2346,
+            "P50": 26.3002,
+            "P95": 40.8191,
+            "P_mayor_que_equilibrio": {
+              "modelo_original_A_ce95": 0.0,
+              "modelo_original_B_ce95": 0.0052,
+              "hoja_compost_ecoparc51.4_ce95": 0.0,
+              "hoja_compost_amb32.74_ce95": 0.0,
+              "modelo_original_A_ce32.74": 0.0,
+              "modelo_original_B_ce32.74": 0.0,
+              "hoja_compost_ecoparc51.4_ce32.74": 0.0,
+              "hoja_compost_amb32.74_ce32.74": 0.0,
+              "modelo_original_A_ce0": 0.0,
+              "modelo_original_B_ce0": 0.0,
+              "hoja_compost_ecoparc51.4_ce0": 0.0,
+              "hoja_compost_amb32.74_ce0": 0.0
+            },
+            "P_mayor_300t": 0.0
+          }
+        },
+        "viario_chm3m_franja_ancha": {
+          "descripcion": "idem, semianchura ×1,5",
+          "copa_ha": 14.254,
+          "extremos_combinados_t": {
+            "minimo": 11.165,
+            "puntos_medios": 40.0035,
+            "maximo": 96.6373
+          },
+          "mc_triangular": {
+            "n": 1000000,
+            "semilla": 20261122,
+            "media": 40.2056,
+            "P5": 24.0215,
+            "P50": 39.5659,
+            "P95": 58.6474,
+            "P_mayor_que_equilibrio": {
+              "modelo_original_A_ce95": 0.0225,
+              "modelo_original_B_ce95": 0.2047,
+              "hoja_compost_ecoparc51.4_ce95": 0.0,
+              "hoja_compost_amb32.74_ce95": 0.0,
+              "modelo_original_A_ce32.74": 0.0,
+              "modelo_original_B_ce32.74": 0.0003,
+              "hoja_compost_ecoparc51.4_ce32.74": 0.0,
+              "hoja_compost_amb32.74_ce32.74": 0.0,
+              "modelo_original_A_ce0": 0.0,
+              "modelo_original_B_ce0": 0.0,
+              "hoja_compost_ecoparc51.4_ce0": 0.0,
+              "hoja_compost_amb32.74_ce0": 0.0
+            },
+            "P_mayor_300t": 0.0
+          },
+          "mc_uniforme": {
+            "n": 1000000,
+            "semilla": 20261122,
+            "media": 40.426,
+            "P5": 19.749,
+            "P50": 39.4295,
+            "P95": 65.298,
+            "P_mayor_que_equilibrio": {
+              "modelo_original_A_ce95": 0.0682,
+              "modelo_original_B_ce95": 0.2853,
+              "hoja_compost_ecoparc51.4_ce95": 0.0,
+              "hoja_compost_amb32.74_ce95": 0.0,
+              "modelo_original_A_ce32.74": 0.0,
+              "modelo_original_B_ce32.74": 0.0041,
+              "hoja_compost_ecoparc51.4_ce32.74": 0.0,
+              "hoja_compost_amb32.74_ce32.74": 0.0,
+              "modelo_original_A_ce0": 0.0,
+              "modelo_original_B_ce0": 0.0,
+              "hoja_compost_ecoparc51.4_ce0": 0.0,
+              "hoja_compost_amb32.74_ce0": 0.0
+            },
+            "P_mayor_300t": 0.0
+          },
+          "mc_triangular_techo_bernal": {
+            "n": 1000000,
+            "semilla": 20261122,
+            "media": 52.7737,
+            "P5": 28.0882,
+            "P50": 51.8963,
+            "P95": 80.5455,
+            "P_mayor_que_equilibrio": {
+              "modelo_original_A_ce95": 0.2547,
+              "modelo_original_B_ce95": 0.5746,
+              "hoja_compost_ecoparc51.4_ce95": 0.0,
+              "hoja_compost_amb32.74_ce95": 0.0,
+              "modelo_original_A_ce32.74": 0.0,
+              "modelo_original_B_ce32.74": 0.0605,
+              "hoja_compost_ecoparc51.4_ce32.74": 0.0,
+              "hoja_compost_amb32.74_ce32.74": 0.0,
+              "modelo_original_A_ce0": 0.0,
+              "modelo_original_B_ce0": 0.0,
+              "hoja_compost_ecoparc51.4_ce0": 0.0,
+              "hoja_compost_amb32.74_ce0": 0.0
+            },
+            "P_mayor_300t": 0.0
+          }
+        },
+        "viario_chm2m": {
+          "descripcion": "copa CHM >= 2 m sobre viario (incluye árboles jóvenes y arbustos altos)",
+          "copa_ha": 14.6107,
+          "extremos_combinados_t": {
+            "minimo": 11.4444,
+            "puntos_medios": 41.0045,
+            "maximo": 99.0554
+          },
+          "mc_triangular": {
+            "n": 1000000,
+            "semilla": 20261122,
+            "media": 41.2116,
+            "P5": 24.6226,
+            "P50": 40.5559,
+            "P95": 60.1149,
+            "P_mayor_que_equilibrio": {
+              "modelo_original_A_ce95": 0.0301,
+              "modelo_original_B_ce95": 0.2348,
+              "hoja_compost_ecoparc51.4_ce95": 0.0,
+              "hoja_compost_amb32.74_ce95": 0.0,
+              "modelo_original_A_ce32.74": 0.0,
+              "modelo_original_B_ce32.74": 0.0006,
+              "hoja_compost_ecoparc51.4_ce32.74": 0.0,
+              "hoja_compost_amb32.74_ce32.74": 0.0,
+              "modelo_original_A_ce0": 0.0,
+              "modelo_original_B_ce0": 0.0,
+              "hoja_compost_ecoparc51.4_ce0": 0.0,
+              "hoja_compost_amb32.74_ce0": 0.0
+            },
+            "P_mayor_300t": 0.0
+          },
+          "mc_uniforme": {
+            "n": 1000000,
+            "semilla": 20261122,
+            "media": 41.4376,
+            "P5": 20.2431,
+            "P50": 40.4161,
+            "P95": 66.9319,
+            "P_mayor_que_equilibrio": {
+              "modelo_original_A_ce95": 0.0829,
+              "modelo_original_B_ce95": 0.3108,
+              "hoja_compost_ecoparc51.4_ce95": 0.0,
+              "hoja_compost_amb32.74_ce95": 0.0,
+              "modelo_original_A_ce32.74": 0.0,
+              "modelo_original_B_ce32.74": 0.0064,
+              "hoja_compost_ecoparc51.4_ce32.74": 0.0,
+              "hoja_compost_amb32.74_ce32.74": 0.0,
+              "modelo_original_A_ce0": 0.0,
+              "modelo_original_B_ce0": 0.0,
+              "hoja_compost_ecoparc51.4_ce0": 0.0,
+              "hoja_compost_amb32.74_ce0": 0.0
+            },
+            "P_mayor_300t": 0.0
+          },
+          "mc_triangular_techo_bernal": {
+            "n": 1000000,
+            "semilla": 20261122,
+            "media": 54.0942,
+            "P5": 28.7911,
+            "P50": 53.1949,
+            "P95": 82.5609,
+            "P_mayor_que_equilibrio": {
+              "modelo_original_A_ce95": 0.2841,
+              "modelo_original_B_ce95": 0.6035,
+              "hoja_compost_ecoparc51.4_ce95": 0.0,
+              "hoja_compost_amb32.74_ce95": 0.0,
+              "modelo_original_A_ce32.74": 0.0,
+              "modelo_original_B_ce32.74": 0.0747,
+              "hoja_compost_ecoparc51.4_ce32.74": 0.0,
+              "hoja_compost_amb32.74_ce32.74": 0.0,
+              "modelo_original_A_ce0": 0.0,
+              "modelo_original_B_ce0": 0.0001,
+              "hoja_compost_ecoparc51.4_ce0": 0.0,
+              "hoja_compost_amb32.74_ce0": 0.0
+            },
+            "P_mayor_300t": 0.0
+          }
+        },
+        "viario_chm2m_franja_ancha": {
+          "descripcion": "CHM >= 2 m, semianchura ×1,5 (cota alta de copa)",
+          "copa_ha": 20.4967,
+          "extremos_combinados_t": {
+            "minimo": 16.0548,
+            "puntos_medios": 57.5235,
+            "maximo": 138.9606
+          },
+          "mc_triangular": {
+            "n": 1000000,
+            "semilla": 20261122,
+            "media": 57.814,
+            "P5": 34.542,
+            "P50": 56.8942,
+            "P95": 84.3326,
+            "P_mayor_que_equilibrio": {
+              "modelo_original_A_ce95": 0.3494,
+              "modelo_original_B_ce95": 0.7027,
+              "hoja_compost_ecoparc51.4_ce95": 0.0,
+              "hoja_compost_amb32.74_ce95": 0.0,
+              "modelo_original_A_ce32.74": 0.0,
+              "modelo_original_B_ce32.74": 0.0923,
+              "hoja_compost_ecoparc51.4_ce32.74": 0.0,
+              "hoja_compost_amb32.74_ce32.74": 0.0,
+              "modelo_original_A_ce0": 0.0,
+              "modelo_original_B_ce0": 0.0001,
+              "hoja_compost_ecoparc51.4_ce0": 0.0,
+              "hoja_compost_amb32.74_ce0": 0.0
+            },
+            "P_mayor_300t": 0.0
+          },
+          "mc_uniforme": {
+            "n": 1000000,
+            "semilla": 20261122,
+            "media": 58.131,
+            "P5": 28.3982,
+            "P50": 56.698,
+            "P95": 93.8959,
+            "P_mayor_que_equilibrio": {
+              "modelo_original_A_ce95": 0.3971,
+              "modelo_original_B_ce95": 0.6282,
+              "hoja_compost_ecoparc51.4_ce95": 0.0,
+              "hoja_compost_amb32.74_ce95": 0.0,
+              "modelo_original_A_ce32.74": 0.0004,
+              "modelo_original_B_ce32.74": 0.1719,
+              "hoja_compost_ecoparc51.4_ce32.74": 0.0,
+              "hoja_compost_amb32.74_ce32.74": 0.0,
+              "modelo_original_A_ce0": 0.0,
+              "modelo_original_B_ce0": 0.0024,
+              "hoja_compost_ecoparc51.4_ce0": 0.0,
+              "hoja_compost_amb32.74_ce0": 0.0
+            },
+            "P_mayor_300t": 0.0
+          },
+          "mc_triangular_techo_bernal": {
+            "n": 1000000,
+            "semilla": 20261122,
+            "media": 75.8865,
+            "P5": 40.3898,
+            "P50": 74.6248,
+            "P95": 115.8212,
+            "P_mayor_que_equilibrio": {
+              "modelo_original_A_ce95": 0.6938,
+              "modelo_original_B_ce95": 0.8795,
+              "hoja_compost_ecoparc51.4_ce95": 0.0,
+              "hoja_compost_amb32.74_ce95": 0.0,
+              "modelo_original_A_ce32.74": 0.0255,
+              "modelo_original_B_ce32.74": 0.4289,
+              "hoja_compost_ecoparc51.4_ce32.74": 0.0,
+              "hoja_compost_amb32.74_ce32.74": 0.0,
+              "modelo_original_A_ce0": 0.0,
+              "modelo_original_B_ce0": 0.0476,
+              "hoja_compost_ecoparc51.4_ce0": 0.0,
+              "hoja_compost_amb32.74_ce0": 0.0
+            },
+            "P_mayor_300t": 0.0
+          }
+        }
+      },
+      "escenarios_por_arbol_ciudades": {
+        "ratio_directrius_9_hab": {
+          "arboles": 7177.6667,
+          "kg_por_arbol_rango": [
+            9.0244,
+            18.2927
+          ],
+          "extremos_t": {
+            "minimo": 64.7741,
+            "maximo": 131.2988
+          },
+          "madrid_13_6_kg_t": 97.5206,
+          "mc_uniforme": {
+            "n": 1000000,
+            "semilla": 20261122,
+            "media": 98.0119,
+            "P5": 68.105,
+            "P50": 97.996,
+            "P95": 127.9599,
+            "P_mayor_que_equilibrio": {
+              "modelo_original_A_ce95": 1.0,
+              "modelo_original_B_ce95": 1.0,
+              "hoja_compost_ecoparc51.4_ce95": 0.0,
+              "hoja_compost_amb32.74_ce95": 0.0,
+              "modelo_original_A_ce32.74": 0.1145,
+              "modelo_original_B_ce32.74": 0.7883,
+              "hoja_compost_ecoparc51.4_ce32.74": 0.0,
+              "hoja_compost_amb32.74_ce32.74": 0.0,
+              "modelo_original_A_ce0": 0.0,
+              "modelo_original_B_ce0": 0.2228,
+              "hoja_compost_ecoparc51.4_ce0": 0.0,
+              "hoja_compost_amb32.74_ce0": 0.0
+            },
+            "P_mayor_300t": 0.0
+          }
+        },
+        "osm_en_viario": {
+          "arboles": 9892,
+          "kg_por_arbol_rango": [
+            9.0244,
+            18.2927
+          ],
+          "extremos_t": {
+            "minimo": 89.2693,
+            "maximo": 180.9512
+          },
+          "madrid_13_6_kg_t": 134.3993,
+          "mc_uniforme": {
+            "n": 1000000,
+            "semilla": 20261122,
+            "media": 135.0765,
+            "P5": 93.8598,
+            "P50": 135.0546,
+            "P95": 176.3497,
+            "P_mayor_que_equilibrio": {
+              "modelo_original_A_ce95": 1.0,
+              "modelo_original_B_ce95": 1.0,
+              "hoja_compost_ecoparc51.4_ce95": 0.0,
+              "hoja_compost_amb32.74_ce95": 0.0,
+              "modelo_original_A_ce32.74": 0.6249,
+              "modelo_original_B_ce32.74": 1.0,
+              "hoja_compost_ecoparc51.4_ce32.74": 0.0,
+              "hoja_compost_amb32.74_ce32.74": 0.0,
+              "modelo_original_A_ce0": 0.0,
+              "modelo_original_B_ce0": 0.7038,
+              "hoja_compost_ecoparc51.4_ce0": 0.0,
+              "hoja_compost_amb32.74_ce0": 0.0
+            },
+            "P_mayor_300t": 0.0
+          }
+        }
+      },
+      "no_recogible_hoja_fresca_t": {
+        "parque": {
+          "copa_ha": 6.7253,
+          "bajo": 10.5357,
+          "alto": 50.6614
+        },
+        "otro_urbano": {
+          "copa_ha": 9.1582,
+          "bajo": 14.347,
+          "alto": 68.9881
+        },
+        "bosque_osm_coef_pinea": {
+          "copa_ha": 59.3374,
+          "bajo": 93.7314,
+          "alto": 238.0202
+        },
+        "otro_resto": {
+          "copa_ha": 39.0507,
+          "bajo": 61.176,
+          "alto": 294.1672
+        },
+        "nota": "Los bosques OSM (59,3 ha de copa >= 3 m) solo tienen leaf_type=needleleaved en 1,5 ha; el resto no está etiquetado (incluye pinares litorales y posibles riberas). Se usa el coeficiente de Pinus pinea como referencia, sin poder separar especies."
+      },
+      "copa_3m_por_categoria_ha": {
+        "bosque_aciculifolio": 1.5052,
+        "bosque_otro": 57.8322,
+        "viario": 10.1351,
+        "parque": 6.7253,
+        "otro_urbano": 9.1582,
+        "aeropuerto": 0.7448,
+        "otro_resto": 39.0507
+      },
+      "arboles_osm_por_categoria": {
+        "bosque_aciculifolio": 0,
+        "bosque_otro": 0,
+        "viario": 9892,
+        "parque": 3377,
+        "otro_urbano": 5620,
+        "aeropuerto": 0,
+        "otro_resto": 686
+      },
+      "por_arbol_para_300t": {
+        "arboles_urbanos_elprat_cat": 15000,
+        "kg_fresco_por_arbol": 20.0,
+        "arboles_osm_viario": 9892,
+        "kg_fresco_por_arbol_osm_viario": 30.3275
+      }
+    },
+    "poda_i_jardineria_arc_t": {
+      "2000": 228.11,
+      "2001": 327.54,
+      "2002": 185.12,
+      "2003": 252.14,
+      "2004": 153.26,
+      "2005": 511.4,
+      "2006": 487.47,
+      "2007": 582.67,
+      "2008": 365.44,
+      "2009": 542.9,
+      "2010": 577.8,
+      "2011": 406.21,
+      "2012": 547.72,
+      "2013": 707.9,
+      "2014": 1201.84,
+      "2015": 738.21,
+      "2016": 538.79,
+      "2017": 851.91,
+      "2018": 691.71,
+      "2019": 686.42,
+      "2020": 966.14,
+      "2021": 556.35,
+      "2022": 772.63,
+      "2023": 577.67,
+      "2024": 562.18
+    },
+    "poda_i_jardineria_media_2015_2024_t": 694.2,
+    "precios": [
+      {
+        "concepto": "astilla de madera A1/A2 (consumidor, con IVA y transporte)",
+        "valor": "149,78 €/t (3T2026)",
+        "fuente": "P1",
+        "estado": "verificación parcial"
+      },
+      {
+        "concepto": "tratamiento fracción vegetal AMB (máximo licitación, sin IVA)",
+        "valor": "32,74 €/t",
+        "fuente": "P2",
+        "estado": "verificado"
+      },
+      {
+        "concepto": "impuesto cedido Cataluña: depósito residuos municipales / rebuig",
+        "valor": "75,00 / 56,25 €/t (desde 26-3-2026)",
+        "fuente": "P3",
+        "estado": "verificado"
+      },
+      {
+        "concepto": "impuesto cedido Cataluña: incineración D10 municipales / rebuig",
+        "valor": "75,00 / 56,25 €/t",
+        "fuente": "P3",
+        "estado": "verificado"
+      },
+      {
+        "concepto": "impuesto cedido Cataluña: incineración R01 municipales / rebuig",
+        "valor": "37,50 / 18,75 €/t",
+        "fuente": "P3",
+        "estado": "verificado"
+      },
+      {
+        "concepto": "compost (referencia de consorcio catalán, no AMB)",
+        "valor": "5–15 €/t",
+        "fuente": "P4",
+        "estado": "verificado"
+      },
+      {
+        "concepto": "contrato de limpieza viaria y recogida de El Prat (global)",
+        "valor": "8.530.291,40 € netos (adjudicación 2018)",
+        "fuente": "P5",
+        "estado": "verificado; no desglosa la recogida de hoja"
+      }
+    ],
+    "plantaciones_por_ano": [
+      {
+        "ano": "2018",
+        "arboles_plantados": "",
+        "tipo_dato": "sin_dato",
+        "detalle": "Solo consta que había 56 especies (no el número de árboles plantados)",
+        "fuente_url": "https://www.elprat.cat/actualitat/noticies/el-prat-planta-mes-de-mil-arbres-nous"
+      },
+      {
+        "ano": "2019",
+        "arboles_plantados": "",
+        "tipo_dato": "sin_dato",
+        "detalle": "Directrius de l'arbrat viari entregadas en octubre de 2019 (inventario no publicado en abierto)",
+        "fuente_url": "https://seu-e.cat/documents/1389630/9117304/Directrius+de+Manteniment+de+l%E2%80%99Arbrat+Viari+del+municipi/b78e3da7-e91e-468e-9fe7-640b29a16ee1"
+      },
+      {
+        "ano": "2020",
+        "arboles_plantados": "",
+        "tipo_dato": "sin_dato",
+        "detalle": "",
+        "fuente_url": ""
+      },
+      {
+        "ano": "2021",
+        "arboles_plantados": "48",
+        "tipo_dato": "previsto_proyecto",
+        "detalle": "Avinguda del Canal: se plantarán 48 árboles (proyecto presentado el 29-10-2021; no es el total municipal)",
+        "fuente_url": "https://www.elprat.cat/actualitat/noticies/reunio-veinal-explicar-la-nova-avinguda-del-canal"
+      },
+      {
+        "ano": "2022",
+        "arboles_plantados": "",
+        "tipo_dato": "sin_dato",
+        "detalle": "",
+        "fuente_url": ""
+      },
+      {
+        "ano": "2023",
+        "arboles_plantados": "0",
+        "tipo_dato": "declarado",
+        "detalle": "Sin plantaciones por la sequía (la noticia de 25-3-2025 dice que en los dos años anteriores no fue posible plantar)",
+        "fuente_url": "https://www.elprat.cat/actualitat/noticies/el-prat-planta-mes-de-mil-arbres-nous"
+      },
+      {
+        "ano": "2024",
+        "arboles_plantados": "0",
+        "tipo_dato": "declarado",
+        "detalle": "Ídem",
+        "fuente_url": "https://www.elprat.cat/actualitat/noticies/el-prat-planta-mes-de-mil-arbres-nous"
+      },
+      {
+        "ano": "2025",
+        "arboles_plantados": "1000",
+        "tipo_dato": "declarado_minimo",
+        "detalle": "Más de 1.000: unas 500 en el núcleo urbano y más de 600 en el Eixample Sud (campaña en curso a 25-3-2025)",
+        "fuente_url": "https://www.elprat.cat/actualitat/noticies/el-prat-planta-mes-de-mil-arbres-nous"
+      },
+      {
+        "ano": "2026",
+        "arboles_plantados": "340",
+        "tipo_dato": "previsto",
+        "detalle": "Campaña anual: 340 árboles de 43 especies en unos 375 puntos (anuncio de 15-1-2026)",
+        "fuente_url": "https://www.elprat.cat/actualitat/noticies/arrenca-la-nova-campanya-anual-de-plantacio-darbrat-urba-la-ciutat"
+      }
+    ],
+    "lineas_separadas_base": {
+      "hoja": [
+        {
+          "coste_evitado": 95.0,
+          "tarifa": "ecoparc_51_40_E2",
+          "equilibrio_t": 608.1,
+          "margen_t": 9.045,
+          "ano1_300_t_proyecto": -2786.5,
+          "ano1_viario_chm3m": -5241.31,
+          "ano1_viario_chm3m_franja_estrecha": -5315.48,
+          "ano1_viario_chm3m_franja_ancha": -5136.39,
+          "ano1_viario_chm2m": -5127.35,
+          "ano1_viario_chm2m_franja_ancha": -4977.2,
+          "ano1_por_arbol_ratio_directrius_9_hab": -4613.59,
+          "ano1_por_arbol_osm_en_viario": -4278.02
+        },
+        {
+          "coste_evitado": 95.0,
+          "tarifa": "amb_vegetal_32_74",
+          "equilibrio_t": 198.5,
+          "margen_t": 27.705,
+          "ano1_300_t_proyecto": 2811.5,
+          "ano1_viario_chm3m": -4707.64,
+          "ano1_viario_chm3m_franja_estrecha": -4934.82,
+          "ano1_viario_chm3m_franja_ancha": -4386.26,
+          "ano1_viario_chm2m": -4358.55,
+          "ano1_viario_chm2m_franja_ancha": -3898.65,
+          "ano1_por_arbol_ratio_directrius_9_hab": -2784.91,
+          "ano1_por_arbol_osm_en_viario": -1757.05
+        },
+        {
+          "coste_evitado": 32.74,
+          "tarifa": "ecoparc_51_40_E2",
+          "equilibrio_t": "sin equilibrio",
+          "margen_t": -53.215,
+          "ano1_300_t_proyecto": -21464.5,
+          "ano1_viario_chm3m": -7021.95,
+          "ano1_viario_chm3m_franja_estrecha": -6585.59,
+          "ano1_viario_chm3m_franja_ancha": -7639.24,
+          "ano1_viario_chm2m": -7692.46,
+          "ano1_viario_chm2m_franja_ancha": -8575.83,
+          "ano1_por_arbol_ratio_directrius_9_hab": -10715.07,
+          "ano1_por_arbol_osm_en_viario": -12689.35
+        },
+        {
+          "coste_evitado": 32.74,
+          "tarifa": "amb_vegetal_32_74",
+          "equilibrio_t": "sin equilibrio",
+          "margen_t": -34.555,
+          "ano1_300_t_proyecto": -15866.5,
+          "ano1_viario_chm3m": -6488.27,
+          "ano1_viario_chm3m_franja_estrecha": -6204.92,
+          "ano1_viario_chm3m_franja_ancha": -6889.11,
+          "ano1_viario_chm2m": -6923.67,
+          "ano1_viario_chm2m_franja_ancha": -7497.28,
+          "ano1_por_arbol_ratio_directrius_9_hab": -8886.39,
+          "ano1_por_arbol_osm_en_viario": -10168.38
+        },
+        {
+          "coste_evitado": 0.0,
+          "tarifa": "ecoparc_51_40_E2",
+          "equilibrio_t": "sin equilibrio",
+          "margen_t": -85.955,
+          "ano1_300_t_proyecto": -31286.5,
+          "ano1_viario_chm3m": -7958.31,
+          "ano1_viario_chm3m_franja_estrecha": -7253.48,
+          "ano1_viario_chm3m_franja_ancha": -8955.39,
+          "ano1_viario_chm2m": -9041.35,
+          "ano1_viario_chm2m_franja_ancha": -10468.2,
+          "ano1_por_arbol_ratio_directrius_9_hab": -13923.59,
+          "ano1_por_arbol_osm_en_viario": -17112.52
+        },
+        {
+          "coste_evitado": 0.0,
+          "tarifa": "amb_vegetal_32_74",
+          "equilibrio_t": "sin equilibrio",
+          "margen_t": -67.295,
+          "ano1_300_t_proyecto": -25688.5,
+          "ano1_viario_chm3m": -7424.64,
+          "ano1_viario_chm3m_franja_estrecha": -6872.82,
+          "ano1_viario_chm3m_franja_ancha": -8205.26,
+          "ano1_viario_chm2m": -8272.55,
+          "ano1_viario_chm2m_franja_ancha": -9389.65,
+          "ano1_por_arbol_ratio_directrius_9_hab": -12094.91,
+          "ano1_por_arbol_osm_en_viario": -14591.55
+        }
+      ],
+      "poda_marginal": [
+        {
+          "coste_evitado": 95.0,
+          "lectura": "A",
+          "y_ast": 0.7,
+          "equilibrio_t_p175_E2": 14.1,
+          "equilibrio_t_p149_78_avebiom": 15.6
+        },
+        {
+          "coste_evitado": 95.0,
+          "lectura": "B",
+          "y_ast": 1.0,
+          "equilibrio_t_p175_E2": 10.9,
+          "equilibrio_t_p149_78_avebiom": 12.2
+        },
+        {
+          "coste_evitado": 32.74,
+          "lectura": "A",
+          "y_ast": 0.7,
+          "equilibrio_t_p175_E2": 21.7,
+          "equilibrio_t_p149_78_avebiom": 25.6
+        },
+        {
+          "coste_evitado": 32.74,
+          "lectura": "B",
+          "y_ast": 1.0,
+          "equilibrio_t_p175_E2": 14.9,
+          "equilibrio_t_p149_78_avebiom": 17.5
+        },
+        {
+          "coste_evitado": 0.0,
+          "lectura": "A",
+          "y_ast": 0.7,
+          "equilibrio_t_p175_E2": 30.3,
+          "equilibrio_t_p149_78_avebiom": 38.6
+        },
+        {
+          "coste_evitado": 0.0,
+          "lectura": "B",
+          "y_ast": 1.0,
+          "equilibrio_t_p175_E2": 18.5,
+          "equilibrio_t_p149_78_avebiom": 22.8
+        }
+      ],
+      "fijo_hoja": 5500.0
+    },
+    "revisiones_externas": {
+      "fecha": "2026-11-22",
+      "revisores": {
+        "Oráculo Mesoscópico": "/workspace/oraculo_tmp/ciclohoja_review/revision.md",
+        "AGs-Core Supervisor": "/workspace/agsgpt/supervision/revision_ciclohoja_2026-11-22.md"
+      },
+      "hallazgos": [
+        {
+          "revisor": "Oráculo Mesoscópico",
+          "hallazgo": "(a) s6_hojas.py mezcla dos estimadores de copa (22,3 ha medida y 22,3/0,229 = 97,38 ha) en un único rango",
+          "veredicto": "CONFIRMADO",
+          "comprobacion": "Código v1.2b L34-35: bajo = CHM ≥ 3 m urbano; alto = mismo valor / (22,9/100) = 97,38 ha; central = punto medio",
+          "cambio": "Escenarios de copa separados, cada uno con su Monte Carlo"
+        },
+        {
+          "revisor": "Oráculo Mesoscópico",
+          "hallazgo": "(b) 17,4–660,2 t combina todos los extremos; no es un P5–P95",
+          "veredicto": "CONFIRMADO",
+          "comprobacion": "rango() multiplicaba copa, caída, H y f mínimos (o máximos) a la vez. Ejemplo v1.2c: copa viaria 10,14 ha → producto de máximos 68,7 t frente a P95 = 41,7 t",
+          "cambio": "Media, P5, P50 y P95 por Monte Carlo (semilla 20261122, n = 1.000.000); los extremos combinados se dejan solo como referencia"
+        },
+        {
+          "revisor": "Oráculo Mesoscópico",
+          "hallazgo": "(c) Redondeo intermedio en L29 y L41",
+          "veredicto": "CONFIRMADO",
+          "comprobacion": "34,9347 → 34,9; 34,9 × 0,5 = 17,45 → round() = 17,4. Sin redondeo intermedio: 17,467 → 17,5. Efecto 0,1 t",
+          "cambio": "Se redondea solo al escribir (4 decimales en JSON)"
+        },
+        {
+          "revisor": "Oráculo Mesoscópico",
+          "hallazgo": "(d) El factor ÷0,229 no está justificado",
+          "veredicto": "CONFIRMADO",
+          "comprobacion": "El 22,9 % es la fracción de puntos OSM urbanos con dosel ≥ 3 m (s5_validacion.py), no un déficit de área. No se ha encontrado fuente que convierta esa tasa en factor de área",
+          "cambio": "Eliminado. Cota alta sustituida por copa CHM ≥ 2 m medida y por una franja viaria ×1,5"
+        },
+        {
+          "revisor": "Oráculo Mesoscópico",
+          "hallazgo": "(e) Las 125,2 ha incluyen pinares cuya hoja no se recoge",
+          "veredicto": "CONFIRMADO, con matiz",
+          "comprobacion": "59,3 ha de las 125,2 ha (CHM ≥ 3 m) están dentro de bosques OSM (natural=wood). Solo 1,5 ha tienen leaf_type=needleleaved; el resto no está etiquetado (incluye la relación «Pineda de Can Camins»). Las 125,2 ha nunca entraron en la hoja recogible",
+          "cambio": "Copa separada en bosque, viario, parque, otro urbano, aeropuerto y resto; los bosques se dan aparte con el coeficiente de Pinus pinea y no son recogibles"
+        },
+        {
+          "revisor": "Oráculo Mesoscópico",
+          "hallazgo": "(f) El equilibrio de 123,64 t solo vale con coste incremental de personal nulo",
+          "veredicto": "CONFIRMADO",
+          "comprobacion": "8.000 / (104,7035 − 40) = 123,64 t. Con personal documento: 900,3 t; con 6 meses: 639,6 t (resultados.json). Además ese equilibrio es del modelo con astilla, que no aplica a la hoja",
+          "cambio": "Se indica junto a cada umbral; P(masa > equilibrio) se calcula con los umbrales del escenario BASE y se advierte"
+        },
+        {
+          "revisor": "Oráculo Mesoscópico",
+          "hallazgo": "Hill et al. 2022: hojarasca secada al aire, no en estufa",
+          "veredicto": "CONFIRMADO",
+          "comprobacion": "Texto del artículo: «Samples were air-dried and weighed»; cesta de 0,21 m² cerca del tronco como proxy de copa",
+          "cambio": "Anotado como riesgo (posible sesgo al alza de la masa fresca); sin corrección numérica por falta de dato"
+        },
+        {
+          "revisor": "Oráculo Mesoscópico / AGs-Core Supervisor",
+          "hallazgo": "La fórmula fresco = seco/(1 − H) es correcta (H en base húmeda)",
+          "veredicto": "CONFIRMADO",
+          "comprobacion": "Mudryk 2021 usa PN-EN ISO 18134-1 (agua / masa húmeda); Pňakovič y Dzurenda 2015 definen W_r y secan a W_r = 0",
+          "cambio": "Sin cambios"
+        },
+        {
+          "revisor": "AGs-Core Supervisor",
+          "hallazgo": "(1) La hoja no puede venderse como astilla (ISO 17225-4: ceniza ≤ 1,5 %; hoja 4,8–13,1 %)",
+          "veredicto": "CONFIRMADO, con matiz",
+          "comprobacion": "TFZ Bayern 2023: A1/A2 ≤ 1,5 % y B1/B2 ≤ 3,0 % de ceniza en base seca, y solo admite madera como origen. Hoja: 4,8–13,1 % (Pňakovič y Dzurenda 2015, abstract); pellet de hoja de plátano 11,15 % (Mudryk 2021). El −1.080 € del revisor se reproduce, pero mantiene s = 0,7 sin coste para ese 70 % y la astilladora",
+          "cambio": "Línea HOJA → compost (s = 0, sin astilladora) y línea PODA LEÑOSA → astilla, separadas en modelo.py"
+        },
+        {
+          "revisor": "AGs-Core Supervisor",
+          "hallazgo": "(2) Aplicar f solo a la copa sobre vía pública",
+          "veredicto": "APLICADO",
+          "comprobacion": "Copa CHM sobre una franja OSM de calles y aceras (semianchura por tipo de vía = SUPUESTO; sensibilidad ×0,67 y ×1,5)",
+          "cambio": "f se aplica solo al viario; parques, patios y bosques se dan como no recogibles"
+        },
+        {
+          "revisor": "AGs-Core Supervisor",
+          "hallazgo": "(3a) Bernal et al. 2003: 562,6 g/m² (plátano 68 %)",
+          "veredicto": "CONFIRMADO",
+          "comprobacion": "Resumen en Crossref: «562.6 ± 10.1 g dry wt m−2, 68 % planetree, 32 % alder». El DOI con resumen es 10.2134/jeq2003.1910; 10.2134/jeq2003.0191 resuelve al mismo título",
+          "cambio": "Usado como techo de sensibilidad (5,626 t/ha), no como base (bosque de ribera cerrado)"
+        },
+        {
+          "revisor": "AGs-Core Supervisor",
+          "hallazgo": "(3b) Santa Regina 2001: Pinus pinea 213 g/m²/año de acícula",
+          "veredicto": "CONFIRMADO",
+          "comprobacion": "Resumen: hojarasca total del pinar de P. pinea 2.400 kg/ha/año, 89 % acícula; la tabla del texto da 213 g/m² para hoja/acícula",
+          "cambio": "Coeficiente superior de bosque 2,13 t/ha"
+        },
+        {
+          "revisor": "AGs-Core Supervisor",
+          "hallazgo": "(3c) Berg et al. 1999: P. pinea 121 g/m²/año (Doñana)",
+          "veredicto": "CONFIRMADO",
+          "comprobacion": "Texto: «from 1 210 kg·ha−1·year−1 at site Donana with stone pine to above 6 600 … in Bretagne»",
+          "cambio": "Coeficiente inferior de bosque 1,21 t/ha"
+        },
+        {
+          "revisor": "AGs-Core Supervisor",
+          "hallazgo": "(4a) Vitoria-Gasteiz 370 t y 750 t; ~41.000 árboles en alcorque",
+          "veredicto": "CONFIRMADO",
+          "comprobacion": "Nota municipal 13-2-2024 (370 t, campaña 2023-24); Europa Press 20-11-2026 (750 t en 2025; 646,8 t a 18-11-2026; 120.000 árboles); Europa Press 23-10-2026 (~41.000 alcorques). Con 120.000 árboles salen 3,1–6,3 kg/árbol: el revisor omitió el 3,1",
+          "cambio": "Escenario por árbol: 9,0–18,3 kg por árbol de calle"
+        },
+        {
+          "revisor": "AGs-Core Supervisor",
+          "hallazgo": "(4b) Madrid 4.076 t y 254.849 árboles de alineación (≈16 kg/árbol)",
+          "veredicto": "PARCIAL",
+          "comprobacion": "4.076 t de la campaña 2023-24 confirmadas (Madridiario 7-11-2024). Los 254.849 árboles NO se han podido verificar: PENDIENTE. diario.madrid.es (24-11-2022) da «cerca de 300.000 árboles en sus calles», lo que sale a ≈13,6 kg/árbol (años distintos, aproximado)",
+          "cambio": "Solo referencia; no entra en el Monte Carlo"
+        },
+        {
+          "revisor": "AGs-Core Supervisor",
+          "hallazgo": "(4c) Valladolid ≈1.400 t",
+          "veredicto": "PENDIENTE",
+          "comprobacion": "No comprobado",
+          "cambio": "Ninguno"
+        },
+        {
+          "revisor": "AGs-Core Supervisor",
+          "hallazgo": "(5) El coste evitado de 95 €/t no tiene fuente y las 300 t no tienen unidad",
+          "veredicto": "CONFIRMADO",
+          "comprobacion": "inputs.yaml: fuente «memoria v2.1 … línea base no documentada»; masa_base_t «t/temporada» sin base fresca o seca",
+          "cambio": "Marcado como SIN FUENTE y SIN DEFINIR en inputs.yaml y verificacion.md"
+        },
+        {
+          "revisor": "AGs-Core Supervisor",
+          "hallazgo": "E-9: sin astilla, con 95 €/t, equilibrio ≈ 194 t; con 32,74 €/t no hay",
+          "veredicto": "PARCIAL",
+          "comprobacion": "Se reproduce con s = 0,7. Con la hoja entera a compost (s = 0): 608,1 t con tarifa Ecoparc 51,40 €/t (E2, sin fuente) o 198,5 t con 32,74 €/t (AMB). Con 32,74 o 0 €/t de coste evitado no hay equilibrio (confirmado)",
+          "cambio": "Tabla de la línea hoja en informe.md"
+        },
+        {
+          "revisor": "AGs-Core Supervisor",
+          "hallazgo": "E-2: cota alta de 50 ha; E-3: Monte Carlo sorteando la copa",
+          "veredicto": "NO ADOPTADO",
+          "comprobacion": "El revisor marca los 50 ha como supuesto ilustrativo; sortear la copa vuelve a mezclar estimadores",
+          "cambio": "Se usan copas medidas (CHM ≥ 3 m y ≥ 2 m) por escenario"
+        },
+        {
+          "revisor": "AGs-Core Supervisor",
+          "hallazgo": "E-7: la hoja barrida puede tener más humedad que la de las fuentes",
+          "veredicto": "PLAUSIBLE, PENDIENTE",
+          "comprobacion": "Las fuentes miden hoja limpia (lonas en Zvolen; rastrillado tras una semana seca en Cracovia). Pňakovič y Dzurenda indican además +1,3–1,9 % de ceniza por polvo con barredora",
+          "cambio": "Medir en el piloto"
+        }
+      ]
+    }
+  },
+  "fuentes": [
+    {
+      "id": "A1",
+      "titulo": "Ajuntament del Prat, «L'arbrat i el verd urbà»",
+      "url": "https://www.elprat.cat/el-prat-ciutat-i-territori/emergencia-climatica/biodiversitat-i-verd-urba/larbrat-i-el-verd-urba",
+      "dato": "más de 15.000 árboles urbanos"
+    },
+    {
+      "id": "A2",
+      "titulo": "Ajuntament del Prat, «El Prat planta més de mil arbres nous» (25-3-2025)",
+      "url": "https://www.elprat.cat/actualitat/noticies/el-prat-planta-mes-de-mil-arbres-nous",
+      "dato": "más de 7.000 árboles en el núcleo urbano; más de 1.000 plantados en 2025; de 56 a 80 especies; sin plantación en 2023–2024 por la sequía"
+    },
+    {
+      "id": "A3",
+      "titulo": "Ajuntament del Prat, campaña anual de plantación (15-1-2026)",
+      "url": "https://www.elprat.cat/actualitat/noticies/arrenca-la-nova-campanya-anual-de-plantacio-darbrat-urba-la-ciutat",
+      "dato": "340 árboles previstos en la campaña 2026; se retiran olmos, chopos y negundos"
+    },
+    {
+      "id": "A4",
+      "titulo": "Certificado JGL 8-6-2020, Directrius de Manteniment de l'Arbrat Viari (exp. 6353/2018)",
+      "url": "https://seu-e.cat/documents/1389630/9117304/Directrius+de+Manteniment+de+l%E2%80%99Arbrat+Viari+del+municipi/b78e3da7-e91e-468e-9fe7-640b29a16ee1",
+      "dato": "plátano ≈ 1/4 del arbolado viario inventariado; 9 habitantes/árbol"
+    },
+    {
+      "id": "A5",
+      "titulo": "Ajuntament del Prat, «Reunió veïnal … Avinguda del Canal» (29-10-2021)",
+      "url": "https://www.elprat.cat/actualitat/noticies/reunio-veinal-explicar-la-nova-avinguda-del-canal",
+      "dato": "48 árboles previstos en la Av. del Canal"
+    },
+    {
+      "id": "G1",
+      "titulo": "OpenStreetMap, consulta Overpass 22-11-2026 (relación 345761; natural=tree)",
+      "url": "https://www.openstreetmap.org/relation/345761",
+      "dato": "límite municipal y 19.575 puntos de árbol (ODbL)"
+    },
+    {
+      "id": "G2",
+      "titulo": "ESA WorldCover 10 m 2020 v100 y 2021 v200 (CC BY 4.0)",
+      "url": "https://esa-worldcover.org",
+      "dato": "clase 10 = cubierta arbórea"
+    },
+    {
+      "id": "G3",
+      "titulo": "Meta/WRI High Resolution Canopy Height Maps 1 m (Tolan et al. 2024, Remote Sens. Environ. 300:113888; CC BY 4.0)",
+      "url": "https://registry.opendata.aws/dataforgood-fb-forests/",
+      "dato": "altura de dosel ~1 m; imágenes 2009–2020 (≈80 % de 2018–2020)"
+    },
+    {
+      "id": "C1",
+      "titulo": "Hill et al. 2022, Urban Ecosystems 25:1097-1109 (Pocatello, EE. UU.), PMC8872876",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8872876/",
+      "dato": "caída de hoja 120–400 g/m²/año entre especies (cestas de 0,21 m² bajo copa; muestras secadas al aire)"
+    },
+    {
+      "id": "C2",
+      "titulo": "Bernal et al. 2003, J. Environ. Qual. 32:191-197 (ribera mediterránea, Cataluña)",
+      "url": "https://doi.org/10.2134/jeq2003.1910",
+      "dato": "562,6 ± 10,1 g peso seco/m²/año; 68 % plátano, 32 % aliso"
+    },
+    {
+      "id": "C3",
+      "titulo": "Mudryk et al. 2021, Energies 14(4):818",
+      "url": "https://doi.org/10.3390/en14040818",
+      "dato": "humedad tras la recogida (base húmeda, ISO 18134-1) 23,2–32,8 %; plátano 23,4 %; tras una semana sin lluvia; ceniza de pellet de hoja de plátano 11,15 % base seca"
+    },
+    {
+      "id": "C4",
+      "titulo": "Pňakovič y Dzurenda 2015, BioResources 10(3):5563-5572",
+      "url": "https://doi.org/10.15376/biores.10.3.5563-5572",
+      "dato": "humedad al caer 36,1–46,9 % (base húmeda); ceniza de hoja seca 4,8–13,1 %"
+    },
+    {
+      "id": "C5",
+      "titulo": "Santa Regina 2001, Forestry 74(4):347-358 (Zamora)",
+      "url": "https://doi.org/10.1093/forestry/74.4.347",
+      "dato": "pinar de Pinus pinea: hojarasca 2.400 kg/ha/año, 89 % acícula (213 g/m²)"
+    },
+    {
+      "id": "C6",
+      "titulo": "Berg et al. 1999, Ann. For. Sci. 56:625-639",
+      "url": "https://doi.org/10.1051/forest:19990801",
+      "dato": "acícula de Pinus pinea en Doñana 1.210 kg/ha/año"
+    },
+    {
+      "id": "N1",
+      "titulo": "TFZ Bayern, Merkblatt 23BKu001 (2023), astilla según DIN EN ISO 17225-4",
+      "url": "https://www.tfz.bayern.de/mam/cms08/biogenefestbrennstoffe/dateien/23bku001_mb_spezifikationen_holzhackschnitzel_a.pdf",
+      "dato": "solo madera como origen; ceniza ≤ 1,5 % (A1/A2) y ≤ 3,0 % (B1/B2) base seca"
+    },
+    {
+      "id": "V1",
+      "titulo": "Ayuntamiento de Vitoria-Gasteiz, nota de prensa 13-2-2024",
+      "url": "https://blogs.vitoria-gasteiz.org/medios/2024/02/13/el-ayuntamiento-termina-la-campana-de-recogida-de-hoja-con-mas-de-370-toneladas-recolectadas/",
+      "dato": "más de 370 t de hoja recogida en 16 semanas; a compost en Júndiz"
+    },
+    {
+      "id": "V2",
+      "titulo": "Europa Press, 20-11-2026, recogida de hoja en Vitoria-Gasteiz",
+      "url": "https://www.europapress.es/euskadi/noticia-servicio-limpieza-recogido-mas-640-toneladas-hoja-calles-vitoria-gasteiz-20261120183033.html",
+      "dato": "750 t en 2025; 646,8 t a 18-11-2026; 120.000 árboles"
+    },
+    {
+      "id": "V3",
+      "titulo": "Europa Press, 23-10-2026, mantenimiento de alcorques en Vitoria-Gasteiz",
+      "url": "https://www.europapress.es/euskadi/noticia-vitoria-gasteiz-adjudica-452000-euros-mantenimiento-mas-40000-alcorques-ciudad-20261023172034.html",
+      "dato": "cerca de 41.000 alcorques individuales en zonas pavimentadas"
+    },
+    {
+      "id": "M1",
+      "titulo": "Madridiario, 7-11-2024, campaña de retirada de la hoja",
+      "url": "https://www.madridiario.es/2-000-operarios-400-sopladoras-recoger-hoja-calles-madrid",
+      "dato": "4.076 t en la campaña 2023-24"
+    },
+    {
+      "id": "M2",
+      "titulo": "Diario de Madrid (Ayuntamiento), 24-11-2022, «La segunda vida de la hoja caduca»",
+      "url": "https://diario.madrid.es/blog/2022/11/24/la-segunda-vida-de-la-hoja-caduca/",
+      "dato": "cerca de 300.000 árboles en las calles (aproximado)"
+    },
+    {
+      "id": "P1",
+      "titulo": "AVEBIOM, Índice de precios de biocombustibles (astilla)",
+      "url": "https://avebiom.org/actividades/indice-de-precios-biocombustibles-solidos/",
+      "dato": "astilla 3T2026: 149,78 €/t; 2T2026: 149,42 €/t; media 2025: 146,41 €/t (con IVA y transporte 100 km; A1/A2, H<35 %) — leído en el buscador; PDF no descargable"
+    },
+    {
+      "id": "P2",
+      "titulo": "AMB, licitación 905451/26 tratamiento de fracción vegetal (PCAP)",
+      "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302601952/BAB2F1E0BDE82DCE3E975F7C2857BD1A",
+      "dato": "precio máximo 32,74 €/t sin IVA"
+    },
+    {
+      "id": "P3",
+      "titulo": "ARC, Tipus gravamen impost cedit de residus 2026–2031 (Decret llei 3/2026)",
+      "url": "https://residus.gencat.cat/web/.content/home/consultes_i_tramits_-_nou/impost_cedit_residus/tipus_impositius_impost_cedit_residus_2026_2031.pdf",
+      "dato": "desde 26-3-2026: depósito residuos municipales 75 €/t, rebuig 56,25 €/t; incineración D10 75 / 56,25 €/t; R01 37,50 / 18,75 €/t"
+    },
+    {
+      "id": "P4",
+      "titulo": "Consorci del Bages, Ordenança fiscal núm. 2 (BOP Barcelona 30-1-2026)",
+      "url": "https://bop.diba.cat/anuncio/descargar-pdf/3891554",
+      "dato": "compost agricultura a granel 5 €/t; horticultura sobre vehículo 15 €/t"
+    },
+    {
+      "id": "P5",
+      "titulo": "BOE-B-2018-39527, formalización del contrato de limpieza y recogida de El Prat",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-B-2018-39527",
+      "dato": "FCC; formalizado 1-7-2018; adjudicación 8.530.291,40 € netos (9.383.320,55 € con IVA); valor estimado 92.605.112,03 €"
+    },
+    {
+      "id": "R1",
+      "titulo": "Generalitat (ARC), Estadístiques de residus municipals (dataset 69zu-w48s)",
+      "url": "https://analisi.transparenciacatalunya.cat/d/69zu-w48s",
+      "dato": "poda i jardineria recogida en El Prat por año"
+    }
+  ],
+  "tareas": [
+    "Pedir al Ajuntament el inventario de arbolado (especie, coordenadas, fecha de plantación, estado) en formato abierto (D10)",
+    "Pedir al Ajuntament/FCC las toneladas de hoja recogidas por mes y su destino (separadas de la poda)",
+    "Validar en campo una muestra de árboles OSM y de copas detectadas",
+    "Medir en el piloto la fracción recogible (f), la humedad y los impropios de la hoja tal como se recoge",
+    "Definir la unidad de masa_base_t (t frescas tal como se recogen) y documentar el coste evitado real (destino actual de la hoja)",
+    "Medir aparte la poda leñosa (única fracción candidata a astilla)",
+    "Afinar la copa viaria con el LiDAR del ICGC",
+    "Actualizar inputs.yaml con la masa medida"
+  ],
+  "riesgos": [
+    "La teledetección infravalora el arbolado viario: solo el 22,9 % de los puntos OSM urbanos tienen dosel ≥ 3 m en el CHM",
+    "El CHM usa imágenes de 2009–2020: no recoge las plantaciones de 2025–2026",
+    "OSM no es un inventario oficial: posiciones y completitud no verificadas; casi sin especie (55 de 19.575) ni fecha",
+    "Los coeficientes de caída foliar no son de El Prat (EE. UU. y bosque ripario); proporción de caducifolios desconocida",
+    "La fracción recogible es un supuesto y la franja viaria usa semianchuras supuestas",
+    "La hoja no es astilla ISO 17225-4 (ceniza 4,8–13,1 % frente a ≤ 1,5–3,0 %): solo compost; sin astilla la línea hoja no alcanza el equilibrio en ningún escenario",
+    "El coste evitado de 95 €/t no tiene fuente y decide la viabilidad; las 300 t no tienen unidad definida",
+    "Hill et al. 2022 pesa hoja secada al aire (no en estufa): posible ligera sobrestimación de la masa fresca"
+  ],
+  "decisiones": [
+    "D10: ¿solicitar formalmente el inventario municipal de arbolado?",
+    "D11: ¿sustituir 300 t por un rango de referencia hasta medir (por ejemplo 20–135 t de hoja fresca recogible)?",
+    "D12: ¿separar en el proyecto la línea hoja (compost) de la línea poda leñosa (astilla)?"
+  ],
+  "proximo_paso": "Lázaro decide D10, D11 y D12; la solicitud de inventario se redacta y pasa por el Jefe de gabinete antes de enviarse."
+}

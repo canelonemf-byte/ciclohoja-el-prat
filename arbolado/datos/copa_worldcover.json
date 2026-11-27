@@ -1,0 +1,130 @@
+{
+  "worldcover_2021_v200": {
+    "pixel_m2_medio": 64.58,
+    "zonas": {
+      "municipio": {
+        "area_ha": 3373.0,
+        "arbolado_ha": 243.7,
+        "arbolado_pct": 7.22,
+        "clases_ha": {
+          "arbolado": 243.7,
+          "matorral": 110.6,
+          "pastizal": 851.0,
+          "cultivos": 209.9,
+          "construido": 1411.8,
+          "suelo_desnudo": 327.6,
+          "agua": 143.1,
+          "humedal_herbaceo": 75.4
+        }
+      },
+      "aeropuerto": {
+        "area_ha": 781.1,
+        "arbolado_ha": 1.9,
+        "arbolado_pct": 0.24,
+        "clases_ha": {
+          "arbolado": 1.9,
+          "matorral": 9.6,
+          "pastizal": 276.9,
+          "cultivos": 0.3,
+          "construido": 339.8,
+          "suelo_desnudo": 149.2,
+          "agua": 1.5,
+          "humedal_herbaceo": 1.9
+        }
+      },
+      "urbano": {
+        "area_ha": 950.8,
+        "arbolado_ha": 28.2,
+        "arbolado_pct": 2.97,
+        "clases_ha": {
+          "arbolado": 28.2,
+          "matorral": 4.3,
+          "pastizal": 99.0,
+          "cultivos": 10.5,
+          "construido": 713.7,
+          "suelo_desnudo": 93.6,
+          "agua": 1.5,
+          "humedal_herbaceo": 0.0
+        }
+      },
+      "resto": {
+        "area_ha": 1641.2,
+        "arbolado_ha": 213.7,
+        "arbolado_pct": 13.02,
+        "clases_ha": {
+          "arbolado": 213.7,
+          "matorral": 96.7,
+          "pastizal": 475.2,
+          "cultivos": 199.0,
+          "construido": 358.4,
+          "suelo_desnudo": 84.8,
+          "agua": 140.1,
+          "humedal_herbaceo": 73.4
+        }
+      }
+    }
+  },
+  "worldcover_2020_v100": {
+    "pixel_m2_medio": 64.58,
+    "zonas": {
+      "municipio": {
+        "area_ha": 3373.0,
+        "arbolado_ha": 116.0,
+        "arbolado_pct": 3.44,
+        "clases_ha": {
+          "arbolado": 116.0,
+          "matorral": 306.7,
+          "pastizal": 462.9,
+          "cultivos": 246.4,
+          "construido": 1554.4,
+          "suelo_desnudo": 448.4,
+          "agua": 118.1,
+          "humedal_herbaceo": 120.2
+        }
+      },
+      "aeropuerto": {
+        "area_ha": 781.1,
+        "arbolado_ha": 0.4,
+        "arbolado_pct": 0.05,
+        "clases_ha": {
+          "arbolado": 0.4,
+          "matorral": 26.7,
+          "pastizal": 157.3,
+          "construido": 521.8,
+          "suelo_desnudo": 64.1,
+          "humedal_herbaceo": 10.7
+        }
+      },
+      "urbano": {
+        "area_ha": 950.8,
+        "arbolado_ha": 12.6,
+        "arbolado_pct": 1.33,
+        "clases_ha": {
+          "arbolado": 12.6,
+          "matorral": 14.2,
+          "pastizal": 55.8,
+          "cultivos": 16.0,
+          "construido": 690.5,
+          "suelo_desnudo": 160.0,
+          "agua": 1.4,
+          "humedal_herbaceo": 0.3
+        }
+      },
+      "resto": {
+        "area_ha": 1641.2,
+        "arbolado_ha": 103.0,
+        "arbolado_pct": 6.28,
+        "clases_ha": {
+          "arbolado": 103.0,
+          "matorral": 265.8,
+          "pastizal": 249.7,
+          "cultivos": 230.4,
+          "construido": 342.1,
+          "suelo_desnudo": 224.4,
+          "agua": 116.7,
+          "humedal_herbaceo": 109.2
+        }
+      }
+    }
+  }
+}

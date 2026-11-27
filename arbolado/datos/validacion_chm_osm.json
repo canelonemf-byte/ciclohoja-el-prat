@@ -1,0 +1,16 @@
+{
+  "urbano": {
+    "n": 17939,
+    "pct_ge_2m": 28.6,
+    "pct_ge_3m": 22.9,
+    "pct_ge_5m": 15.4,
+    "altura_mediana_m": 0.0
+  },
+  "resto": {
+    "n": 1636,
+    "pct_ge_2m": 39.7,
+    "pct_ge_3m": 31.6,
+    "pct_ge_5m": 17.6,
+    "altura_mediana_m": 0.0
+  }
+}

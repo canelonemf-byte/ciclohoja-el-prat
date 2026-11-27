@@ -1,0 +1,1267 @@
+{
+  "escenario_base": {
+    "modo_personal": "oportunidad",
+    "fuente_decision": "Lázaro López Paz, 22-11-2026: «Son empleados ya contratados»",
+    "ano1_A": 30089.05,
+    "equilibrio_A_t": 63.0,
+    "precio_astilla_minimo_A": -29.69,
+    "flujo_plano_A": {
+      "filas": [
+        {
+          "ano": 1,
+          "t": 300,
+          "ingresos": 50089.05,
+          "costes": 20000.0,
+          "neto": 30089.05,
+          "acumulado": 30089.05
+        },
+        {
+          "ano": 2,
+          "t": 300,
+          "ingresos": 50089.05,
+          "costes": 20000.0,
+          "neto": 30089.05,
+          "acumulado": 60178.1
+        },
+        {
+          "ano": 3,
+          "t": 300,
+          "ingresos": 50089.05,
+          "costes": 20000.0,
+          "neto": 30089.05,
+          "acumulado": 90267.15
+        },
+        {
+          "ano": 4,
+          "t": 300,
+          "ingresos": 50089.05,
+          "costes": 20000.0,
+          "neto": 30089.05,
+          "acumulado": 120356.2
+        },
+        {
+          "ano": 5,
+          "t": 300,
+          "ingresos": 50089.05,
+          "costes": 20000.0,
+          "neto": 30089.05,
+          "acumulado": 150445.25
+        }
+      ],
+      "ano_recuperacion": 1
+    },
+    "flujo_crecimiento_A": {
+      "filas": [
+        {
+          "ano": 1,
+          "t": 300,
+          "ingresos": 50089.05,
+          "costes": 20000.0,
+          "neto": 30089.05,
+          "acumulado": 30089.05
+        },
+        {
+          "ano": 2,
+          "t": 375,
+          "ingresos": 62611.31,
+          "costes": 23750.0,
+          "neto": 38861.31,
+          "acumulado": 68950.36
+        },
+        {
+          "ano": 3,
+          "t": 450,
+          "ingresos": 75133.57,
+          "costes": 27250.0,
+          "neto": 47883.57,
+          "acumulado": 116833.94
+        },
+        {
+          "ano": 4,
+          "t": 525,
+          "ingresos": 87655.84,
+          "costes": 31000.0,
+          "neto": 56655.84,
+          "acumulado": 173489.77
+        },
+        {
+          "ano": 5,
+          "t": 600,
+          "ingresos": 100178.1,
+          "costes": 34500.0,
+          "neto": 65678.1,
+          "acumulado": 239167.88
+        }
+      ],
+      "ano_recuperacion": 1
+    },
+    "ano1_B": 41114.05,
+    "equilibrio_B_t": 48.9,
+    "precio_astilla_minimo_B": -20.78,
+    "flujo_plano_B": {
+      "filas": [
+        {
+          "ano": 1,
+          "t": 300,
+          "ingresos": 61114.05,
+          "costes": 20000.0,
+          "neto": 41114.05,
+          "acumulado": 41114.05
+        },
+        {
+          "ano": 2,
+          "t": 300,
+          "ingresos": 61114.05,
+          "costes": 20000.0,
+          "neto": 41114.05,
+          "acumulado": 82228.1
+        },
+        {
+          "ano": 3,
+          "t": 300,
+          "ingresos": 61114.05,
+          "costes": 20000.0,
+          "neto": 41114.05,
+          "acumulado": 123342.15
+        },
+        {
+          "ano": 4,
+          "t": 300,
+          "ingresos": 61114.05,
+          "costes": 20000.0,
+          "neto": 41114.05,
+          "acumulado": 164456.2
+        },
+        {
+          "ano": 5,
+          "t": 300,
+          "ingresos": 61114.05,
+          "costes": 20000.0,
+          "neto": 41114.05,
+          "acumulado": 205570.25
+        }
+      ],
+      "ano_recuperacion": 1
+    },
+    "flujo_crecimiento_B": {
+      "filas": [
+        {
+          "ano": 1,
+          "t": 300,
+          "ingresos": 61114.05,
+          "costes": 20000.0,
+          "neto": 41114.05,
+          "acumulado": 41114.05
+        },
+        {
+          "ano": 2,
+          "t": 375,
+          "ingresos": 76392.56,
+          "costes": 23750.0,
+          "neto": 52642.56,
+          "acumulado": 93756.61
+        },
+        {
+          "ano": 3,
+          "t": 450,
+          "ingresos": 91671.07,
+          "costes": 27250.0,
+          "neto": 64421.07,
+          "acumulado": 158177.69
+        },
+        {
+          "ano": 4,
+          "t": 525,
+          "ingresos": 106949.59,
+          "costes": 31000.0,
+          "neto": 75949.59,
+          "acumulado": 234127.27
+        },
+        {
+          "ano": 5,
+          "t": 600,
+          "ingresos": 122228.1,
+          "costes": 34500.0,
+          "neto": 87728.1,
+          "acumulado": 321855.38
+        }
+      ],
+      "ano_recuperacion": 1
+    },
+    "coste_evitado_casos": [
+      {
+        "caso": "documento_95",
+        "coste_evitado": 95.0,
+        "ano1_A": 30089.05,
+        "equilibrio_A_t": 63.0,
+        "precio_astilla_minimo_A": -29.69,
+        "viable_300t_A": "sí",
+        "ano1_B": 41114.05,
+        "equilibrio_B_t": 48.9,
+        "precio_astilla_minimo_B": -20.78,
+        "viable_300t_B": "sí"
+      },
+      {
+        "caso": "contrato_amb_32_74",
+        "coste_evitado": 32.74,
+        "ano1_A": 11411.05,
+        "equilibrio_A_t": 123.6,
+        "precio_astilla_minimo_A": 97.37,
+        "viable_300t_A": "sí",
+        "ano1_B": 22436.05,
+        "equilibrio_B_t": 78.9,
+        "precio_astilla_minimo_B": 68.16,
+        "viable_300t_B": "sí"
+      },
+      {
+        "caso": "cero",
+        "coste_evitado": 0.0,
+        "ano1_A": 1589.05,
+        "equilibrio_A_t": 250.3,
+        "precio_astilla_minimo_A": 164.19,
+        "viable_300t_A": "sí",
+        "ano1_B": 12614.05,
+        "equilibrio_B_t": 116.4,
+        "precio_astilla_minimo_B": 114.93,
+        "viable_300t_B": "sí"
+      }
+    ],
+    "masa_estimada_recogible": [
+      {
+        "nivel": "viario_chm3m",
+        "t": 28.6,
+        "ano1_A_ce95": -4368.84,
+        "ano1_B_ce95": -3317.79,
+        "ano1_A_ce32_74": -6149.48,
+        "ano1_B_ce32_74": -5098.43,
+        "ano1_A_ce0": -7085.84,
+        "ano1_B_ce0": -6034.79
+      },
+      {
+        "nivel": "viario_chm3m_franja_estrecha",
+        "t": 20.4,
+        "ano1_A_ce95": -5409.94,
+        "ano1_B_ce95": -4660.24,
+        "ano1_A_ce32_74": -6680.05,
+        "ano1_B_ce32_74": -5930.35,
+        "ano1_A_ce0": -7347.94,
+        "ano1_B_ce0": -6598.24
+      },
+      {
+        "nivel": "viario_chm3m_franja_ancha",
+        "t": 40.2,
+        "ano1_A_ce95": -2896.07,
+        "ano1_B_ce95": -1418.72,
+        "ano1_A_ce32_74": -5398.92,
+        "ano1_B_ce32_74": -3921.57,
+        "ano1_A_ce0": -6715.07,
+        "ano1_B_ce0": -5237.72
+      },
+      {
+        "nivel": "viario_chm2m",
+        "t": 41.2,
+        "ano1_A_ce95": -2769.1,
+        "ano1_B_ce95": -1255.0,
+        "ano1_A_ce32_74": -5334.22,
+        "ano1_B_ce32_74": -3820.12,
+        "ano1_A_ce0": -6683.1,
+        "ano1_B_ce0": -5169.0
+      },
+      {
+        "nivel": "viario_chm2m_franja_ancha",
+        "t": 57.8,
+        "ano1_A_ce95": -661.51,
+        "ano1_B_ce95": 1462.64,
+        "ano1_A_ce32_74": -4260.14,
+        "ano1_B_ce32_74": -2135.99,
+        "ano1_A_ce0": -6152.51,
+        "ano1_B_ce0": -4028.36
+      },
+      {
+        "nivel": "por_arbol_ratio_directrius_9_hab",
+        "t": 98.0,
+        "ano1_A_ce95": 4442.42,
+        "ano1_B_ce95": 8043.92,
+        "ano1_A_ce32_74": -1659.06,
+        "ano1_B_ce32_74": 1942.44,
+        "ano1_A_ce0": -4867.58,
+        "ano1_B_ce0": -1266.08
+      },
+      {
+        "nivel": "por_arbol_osm_en_viario",
+        "t": 135.1,
+        "ano1_A_ce95": 9152.77,
+        "ano1_B_ce95": 14117.69,
+        "ano1_A_ce32_74": 741.44,
+        "ano1_B_ce32_74": 5706.37,
+        "ano1_A_ce0": -3681.73,
+        "ano1_B_ce0": 1283.19
+      }
+    ],
+    "lineas_separadas": {
+      "hoja": [
+        {
+          "coste_evitado": 95.0,
+          "tarifa": "ecoparc_51_40_E2",
+          "equilibrio_t": 608.1,
+          "margen_t": 9.045,
+          "ano1_300_t_proyecto": -2786.5,
+          "ano1_viario_chm3m": -5241.31,
+          "ano1_viario_chm3m_franja_estrecha": -5315.48,
+          "ano1_viario_chm3m_franja_ancha": -5136.39,
+          "ano1_viario_chm2m": -5127.35,
+          "ano1_viario_chm2m_franja_ancha": -4977.2,
+          "ano1_por_arbol_ratio_directrius_9_hab": -4613.59,
+          "ano1_por_arbol_osm_en_viario": -4278.02
+        },
+        {
+          "coste_evitado": 95.0,
+          "tarifa": "amb_vegetal_32_74",
+          "equilibrio_t": 198.5,
+          "margen_t": 27.705,
+          "ano1_300_t_proyecto": 2811.5,
+          "ano1_viario_chm3m": -4707.64,
+          "ano1_viario_chm3m_franja_estrecha": -4934.82,
+          "ano1_viario_chm3m_franja_ancha": -4386.26,
+          "ano1_viario_chm2m": -4358.55,
+          "ano1_viario_chm2m_franja_ancha": -3898.65,
+          "ano1_por_arbol_ratio_directrius_9_hab": -2784.91,
+          "ano1_por_arbol_osm_en_viario": -1757.05
+        },
+        {
+          "coste_evitado": 32.74,
+          "tarifa": "ecoparc_51_40_E2",
+          "equilibrio_t": Infinity,
+          "margen_t": -53.215,
+          "ano1_300_t_proyecto": -21464.5,
+          "ano1_viario_chm3m": -7021.95,
+          "ano1_viario_chm3m_franja_estrecha": -6585.59,
+          "ano1_viario_chm3m_franja_ancha": -7639.24,
+          "ano1_viario_chm2m": -7692.46,
+          "ano1_viario_chm2m_franja_ancha": -8575.83,
+          "ano1_por_arbol_ratio_directrius_9_hab": -10715.07,
+          "ano1_por_arbol_osm_en_viario": -12689.35
+        },
+        {
+          "coste_evitado": 32.74,
+          "tarifa": "amb_vegetal_32_74",
+          "equilibrio_t": Infinity,
+          "margen_t": -34.555,
+          "ano1_300_t_proyecto": -15866.5,
+          "ano1_viario_chm3m": -6488.27,
+          "ano1_viario_chm3m_franja_estrecha": -6204.92,
+          "ano1_viario_chm3m_franja_ancha": -6889.11,
+          "ano1_viario_chm2m": -6923.67,
+          "ano1_viario_chm2m_franja_ancha": -7497.28,
+          "ano1_por_arbol_ratio_directrius_9_hab": -8886.39,
+          "ano1_por_arbol_osm_en_viario": -10168.38
+        },
+        {
+          "coste_evitado": 0.0,
+          "tarifa": "ecoparc_51_40_E2",
+          "equilibrio_t": Infinity,
+          "margen_t": -85.955,
+          "ano1_300_t_proyecto": -31286.5,
+          "ano1_viario_chm3m": -7958.31,
+          "ano1_viario_chm3m_franja_estrecha": -7253.48,
+          "ano1_viario_chm3m_franja_ancha": -8955.39,
+          "ano1_viario_chm2m": -9041.35,
+          "ano1_viario_chm2m_franja_ancha": -10468.2,
+          "ano1_por_arbol_ratio_directrius_9_hab": -13923.59,
+          "ano1_por_arbol_osm_en_viario": -17112.52
+        },
+        {
+          "coste_evitado": 0.0,
+          "tarifa": "amb_vegetal_32_74",
+          "equilibrio_t": Infinity,
+          "margen_t": -67.295,
+          "ano1_300_t_proyecto": -25688.5,
+          "ano1_viario_chm3m": -7424.64,
+          "ano1_viario_chm3m_franja_estrecha": -6872.82,
+          "ano1_viario_chm3m_franja_ancha": -8205.26,
+          "ano1_viario_chm2m": -8272.55,
+          "ano1_viario_chm2m_franja_ancha": -9389.65,
+          "ano1_por_arbol_ratio_directrius_9_hab": -12094.91,
+          "ano1_por_arbol_osm_en_viario": -14591.55
+        }
+      ],
+      "poda_marginal": [
+        {
+          "coste_evitado": 95.0,
+          "lectura": "A",
+          "y_ast": 0.7,
+          "equilibrio_t_p175_E2": 14.1,
+          "equilibrio_t_p149_78_avebiom": 15.6
+        },
+        {
+          "coste_evitado": 95.0,
+          "lectura": "B",
+          "y_ast": 1.0,
+          "equilibrio_t_p175_E2": 10.9,
+          "equilibrio_t_p149_78_avebiom": 12.2
+        },
+        {
+          "coste_evitado": 32.74,
+          "lectura": "A",
+          "y_ast": 0.7,
+          "equilibrio_t_p175_E2": 21.7,
+          "equilibrio_t_p149_78_avebiom": 25.6
+        },
+        {
+          "coste_evitado": 32.74,
+          "lectura": "B",
+          "y_ast": 1.0,
+          "equilibrio_t_p175_E2": 14.9,
+          "equilibrio_t_p149_78_avebiom": 17.5
+        },
+        {
+          "coste_evitado": 0.0,
+          "lectura": "A",
+          "y_ast": 0.7,
+          "equilibrio_t_p175_E2": 30.3,
+          "equilibrio_t_p149_78_avebiom": 38.6
+        },
+        {
+          "coste_evitado": 0.0,
+          "lectura": "B",
+          "y_ast": 1.0,
+          "equilibrio_t_p175_E2": 18.5,
+          "equilibrio_t_p149_78_avebiom": 22.8
+        }
+      ],
+      "fijo_hoja": 5500.0
+    }
+  },
+  "masa_base_t": 300.0,
+  "v2x": {
+    "ingresos": {
+      "astilla": 36750.0,
+      "compost": 1633.5,
+      "ahorro": 13080.0,
+      "total": 51463.5
+    },
+    "costes": 70250.0,
+    "neto": -18786.5,
+    "masa_asignada_fraccion": 1.15,
+    "equilibrio_todo_fijo_t": 409.5
+  },
+  "lectura_A": {
+    "astilla": 25725.0,
+    "compost": 490.05,
+    "ahorro": 23874.0,
+    "total": 50089.05
+  },
+  "lectura_B": {
+    "astilla": 36750.0,
+    "compost": 490.05,
+    "ahorro": 23874.0,
+    "total": 61114.05
+  },
+  "ano1_A_documento": -20160.95,
+  "ano1_A_documento_con_capex_1000": -21160.95,
+  "personal": {
+    "documento": 50250.0,
+    "seis_meses_reales": 33385.25,
+    "exacto_base_anual": 33420.25,
+    "oportunidad": 0.0
+  },
+  "diferencia_personal_doc_vs_6m": 16864.75,
+  "equilibrio_t": {
+    "v2x_documento": 442.8,
+    "v2x_seis_meses_reales": 314.6,
+    "v2x_oportunidad": 60.8,
+    "A_documento": 458.8,
+    "A_seis_meses_reales": 326.0,
+    "A_oportunidad": 63.0,
+    "B_documento": 355.8,
+    "B_seis_meses_reales": 252.8,
+    "B_oportunidad": 48.9
+  },
+  "equilibrio_A_doc_con_capex_1000_t": 466.7,
+  "interpolacion_grafico_turnos_t": 530.9,
+  "presupuesto": {
+    "costes_v2x_mas_capex": 78750.0,
+    "techo_menos_presupuesto": 5600.0
+  },
+  "precio_astilla_minimo_300t": {
+    "A_documento": 312.15,
+    "A_seis_meses_reales": 197.42,
+    "A_oportunidad": -29.69,
+    "B_documento": 218.5,
+    "B_seis_meses_reales": 138.2,
+    "B_oportunidad": -20.78
+  },
+  "sensibilidad": {
+    "p_ast": [
+      {
+        "p_ast": 100,
+        "equilibrio_t": 645.7
+      },
+      {
+        "p_ast": 125,
+        "equilibrio_t": 568.5
+      },
+      {
+        "p_ast": 150,
+        "equilibrio_t": 507.8
+      },
+      {
+        "p_ast": 175,
+        "equilibrio_t": 458.8
+      },
+      {
+        "p_ast": 200,
+        "equilibrio_t": 418.4
+      },
+      {
+        "p_ast": 225,
+        "equilibrio_t": 384.6
+      },
+      {
+        "p_ast": 250,
+        "equilibrio_t": 355.8
+      }
+    ],
+    "humedad": [
+      {
+        "h": 0.15,
+        "factor_precio": 1.3751,
+        "equilibrio_t": 366.1
+      },
+      {
+        "h": 0.2,
+        "factor_precio": 1.2813,
+        "equilibrio_t": 385.5
+      },
+      {
+        "h": 0.25,
+        "factor_precio": 1.1876,
+        "equilibrio_t": 407.2
+      },
+      {
+        "h": 0.3,
+        "factor_precio": 1.0938,
+        "equilibrio_t": 431.5
+      },
+      {
+        "h": 0.35,
+        "factor_precio": 1.0,
+        "equilibrio_t": 458.8
+      },
+      {
+        "h": 0.4,
+        "factor_precio": 0.9062,
+        "equilibrio_t": 489.8
+      },
+      {
+        "h": 0.45,
+        "factor_precio": 0.8124,
+        "equilibrio_t": 525.3
+      },
+      {
+        "h": 0.5,
+        "factor_precio": 0.7187,
+        "equilibrio_t": 566.4
+      }
+    ],
+    "particion_s": [
+      {
+        "s": 0.3,
+        "equilibrio_t": 977.7
+      },
+      {
+        "s": 0.4,
+        "equilibrio_t": 762.2
+      },
+      {
+        "s": 0.5,
+        "equilibrio_t": 624.5
+      },
+      {
+        "s": 0.6,
+        "equilibrio_t": 529.0
+      },
+      {
+        "s": 0.7,
+        "equilibrio_t": 458.8
+      },
+      {
+        "s": 0.8,
+        "equilibrio_t": 405.1
+      },
+      {
+        "s": 0.9,
+        "equilibrio_t": 362.6
+      }
+    ],
+    "coste_evitado": [
+      {
+        "coste_evitado": 0.0,
+        "equilibrio_t_doc": 1822.4,
+        "equilibrio_t_6m": 1294.8
+      },
+      {
+        "coste_evitado": 20.0,
+        "equilibrio_t_doc": 1121.0,
+        "equilibrio_t_6m": 796.4
+      },
+      {
+        "coste_evitado": 32.74,
+        "equilibrio_t_doc": 900.3,
+        "equilibrio_t_6m": 639.6
+      },
+      {
+        "coste_evitado": 43.6,
+        "equilibrio_t_doc": 770.9,
+        "equilibrio_t_6m": 547.7
+      },
+      {
+        "coste_evitado": 60.0,
+        "equilibrio_t_doc": 633.4,
+        "equilibrio_t_6m": 450.0
+      },
+      {
+        "coste_evitado": 95.0,
+        "equilibrio_t_doc": 458.8,
+        "equilibrio_t_6m": 326.0
+      }
+    ],
+    "personal": {
+      "documento": 458.8,
+      "seis_meses_reales": 326.0,
+      "oportunidad": 63.0
+    }
+  },
+  "flujos_5_anos": {
+    "crecimiento_A_documento": {
+      "filas": [
+        {
+          "ano": 1,
+          "t": 300,
+          "ingresos": 50089.05,
+          "costes": 70250.0,
+          "neto": -20160.95,
+          "acumulado": -20160.95
+        },
+        {
+          "ano": 2,
+          "t": 375,
+          "ingresos": 62611.31,
+          "costes": 74000.0,
+          "neto": -11388.69,
+          "acumulado": -31549.64
+        },
+        {
+          "ano": 3,
+          "t": 450,
+          "ingresos": 75133.57,
+          "costes": 77500.0,
+          "neto": -2366.43,
+          "acumulado": -33916.06
+        },
+        {
+          "ano": 4,
+          "t": 525,
+          "ingresos": 87655.84,
+          "costes": 81250.0,
+          "neto": 6405.84,
+          "acumulado": -27510.23
+        },
+        {
+          "ano": 5,
+          "t": 600,
+          "ingresos": 100178.1,
+          "costes": 84750.0,
+          "neto": 15428.1,
+          "acumulado": -12082.12
+        }
+      ],
+      "ano_recuperacion": "no alcanzado"
+    },
+    "crecimiento_A_seis_meses_reales": {
+      "filas": [
+        {
+          "ano": 1,
+          "t": 300,
+          "ingresos": 50089.05,
+          "costes": 53385.25,
+          "neto": -3296.2,
+          "acumulado": -3296.2
+        },
+        {
+          "ano": 2,
+          "t": 375,
+          "ingresos": 62611.31,
+          "costes": 57135.25,
+          "neto": 5476.06,
+          "acumulado": 2179.86
+        },
+        {
+          "ano": 3,
+          "t": 450,
+          "ingresos": 75133.57,
+          "costes": 60635.25,
+          "neto": 14498.32,
+          "acumulado": 16678.19
+        },
+        {
+          "ano": 4,
+          "t": 525,
+          "ingresos": 87655.84,
+          "costes": 64385.25,
+          "neto": 23270.59,
+          "acumulado": 39948.77
+        },
+        {
+          "ano": 5,
+          "t": 600,
+          "ingresos": 100178.1,
+          "costes": 67885.25,
+          "neto": 32292.85,
+          "acumulado": 72241.62
+        }
+      ],
+      "ano_recuperacion": 2
+    },
+    "crecimiento_A_oportunidad": {
+      "filas": [
+        {
+          "ano": 1,
+          "t": 300,
+          "ingresos": 50089.05,
+          "costes": 20000.0,
+          "neto": 30089.05,
+          "acumulado": 30089.05
+        },
+        {
+          "ano": 2,
+          "t": 375,
+          "ingresos": 62611.31,
+          "costes": 23750.0,
+          "neto": 38861.31,
+          "acumulado": 68950.36
+        },
+        {
+          "ano": 3,
+          "t": 450,
+          "ingresos": 75133.57,
+          "costes": 27250.0,
+          "neto": 47883.57,
+          "acumulado": 116833.94
+        },
+        {
+          "ano": 4,
+          "t": 525,
+          "ingresos": 87655.84,
+          "costes": 31000.0,
+          "neto": 56655.84,
+          "acumulado": 173489.77
+        },
+        {
+          "ano": 5,
+          "t": 600,
+          "ingresos": 100178.1,
+          "costes": 34500.0,
+          "neto": 65678.1,
+          "acumulado": 239167.88
+        }
+      ],
+      "ano_recuperacion": 1
+    },
+    "crecimiento_B_documento": {
+      "filas": [
+        {
+          "ano": 1,
+          "t": 300,
+          "ingresos": 61114.05,
+          "costes": 70250.0,
+          "neto": -9135.95,
+          "acumulado": -9135.95
+        },
+        {
+          "ano": 2,
+          "t": 375,
+          "ingresos": 76392.56,
+          "costes": 74000.0,
+          "neto": 2392.56,
+          "acumulado": -6743.39
+        },
+        {
+          "ano": 3,
+          "t": 450,
+          "ingresos": 91671.07,
+          "costes": 77500.0,
+          "neto": 14171.07,
+          "acumulado": 7427.69
+        },
+        {
+          "ano": 4,
+          "t": 525,
+          "ingresos": 106949.59,
+          "costes": 81250.0,
+          "neto": 25699.59,
+          "acumulado": 33127.27
+        },
+        {
+          "ano": 5,
+          "t": 600,
+          "ingresos": 122228.1,
+          "costes": 84750.0,
+          "neto": 37478.1,
+          "acumulado": 70605.38
+        }
+      ],
+      "ano_recuperacion": 3
+    },
+    "crecimiento_B_seis_meses_reales": {
+      "filas": [
+        {
+          "ano": 1,
+          "t": 300,
+          "ingresos": 61114.05,
+          "costes": 53385.25,
+          "neto": 7728.8,
+          "acumulado": 7728.8
+        },
+        {
+          "ano": 2,
+          "t": 375,
+          "ingresos": 76392.56,
+          "costes": 57135.25,
+          "neto": 19257.31,
+          "acumulado": 26986.11
+        },
+        {
+          "ano": 3,
+          "t": 450,
+          "ingresos": 91671.07,
+          "costes": 60635.25,
+          "neto": 31035.82,
+          "acumulado": 58021.94
+        },
+        {
+          "ano": 4,
+          "t": 525,
+          "ingresos": 106949.59,
+          "costes": 64385.25,
+          "neto": 42564.34,
+          "acumulado": 100586.27
+        },
+        {
+          "ano": 5,
+          "t": 600,
+          "ingresos": 122228.1,
+          "costes": 67885.25,
+          "neto": 54342.85,
+          "acumulado": 154929.12
+        }
+      ],
+      "ano_recuperacion": 1
+    },
+    "crecimiento_B_oportunidad": {
+      "filas": [
+        {
+          "ano": 1,
+          "t": 300,
+          "ingresos": 61114.05,
+          "costes": 20000.0,
+          "neto": 41114.05,
+          "acumulado": 41114.05
+        },
+        {
+          "ano": 2,
+          "t": 375,
+          "ingresos": 76392.56,
+          "costes": 23750.0,
+          "neto": 52642.56,
+          "acumulado": 93756.61
+        },
+        {
+          "ano": 3,
+          "t": 450,
+          "ingresos": 91671.07,
+          "costes": 27250.0,
+          "neto": 64421.07,
+          "acumulado": 158177.69
+        },
+        {
+          "ano": 4,
+          "t": 525,
+          "ingresos": 106949.59,
+          "costes": 31000.0,
+          "neto": 75949.59,
+          "acumulado": 234127.27
+        },
+        {
+          "ano": 5,
+          "t": 600,
+          "ingresos": 122228.1,
+          "costes": 34500.0,
+          "neto": 87728.1,
+          "acumulado": 321855.38
+        }
+      ],
+      "ano_recuperacion": 1
+    },
+    "crecimiento_A_documento_compra": {
+      "filas": [
+        {
+          "ano": 1,
+          "t": 300,
+          "ingresos": 50089.05,
+          "costes": 68750.0,
+          "neto": -18660.95,
+          "acumulado": -27160.95
+        },
+        {
+          "ano": 2,
+          "t": 375,
+          "ingresos": 62611.31,
+          "costes": 71750.0,
+          "neto": -9138.69,
+          "acumulado": -36299.64
+        },
+        {
+          "ano": 3,
+          "t": 450,
+          "ingresos": 75133.57,
+          "costes": 74750.0,
+          "neto": 383.57,
+          "acumulado": -35916.06
+        },
+        {
+          "ano": 4,
+          "t": 525,
+          "ingresos": 87655.84,
+          "costes": 77750.0,
+          "neto": 9905.84,
+          "acumulado": -26010.23
+        },
+        {
+          "ano": 5,
+          "t": 600,
+          "ingresos": 100178.1,
+          "costes": 80750.0,
+          "neto": 19428.1,
+          "acumulado": -6582.12
+        }
+      ],
+      "ano_recuperacion": "no alcanzado"
+    },
+    "plano_A_documento": {
+      "filas": [
+        {
+          "ano": 1,
+          "t": 300,
+          "ingresos": 50089.05,
+          "costes": 70250.0,
+          "neto": -20160.95,
+          "acumulado": -20160.95
+        },
+        {
+          "ano": 2,
+          "t": 300,
+          "ingresos": 50089.05,
+          "costes": 70250.0,
+          "neto": -20160.95,
+          "acumulado": -40321.9
+        },
+        {
+          "ano": 3,
+          "t": 300,
+          "ingresos": 50089.05,
+          "costes": 70250.0,
+          "neto": -20160.95,
+          "acumulado": -60482.85
+        },
+        {
+          "ano": 4,
+          "t": 300,
+          "ingresos": 50089.05,
+          "costes": 70250.0,
+          "neto": -20160.95,
+          "acumulado": -80643.8
+        },
+        {
+          "ano": 5,
+          "t": 300,
+          "ingresos": 50089.05,
+          "costes": 70250.0,
+          "neto": -20160.95,
+          "acumulado": -100804.75
+        }
+      ],
+      "ano_recuperacion": "no alcanzado"
+    },
+    "plano_A_seis_meses_reales": {
+      "filas": [
+        {
+          "ano": 1,
+          "t": 300,
+          "ingresos": 50089.05,
+          "costes": 53385.25,
+          "neto": -3296.2,
+          "acumulado": -3296.2
+        },
+        {
+          "ano": 2,
+          "t": 300,
+          "ingresos": 50089.05,
+          "costes": 53385.25,
+          "neto": -3296.2,
+          "acumulado": -6592.4
+        },
+        {
+          "ano": 3,
+          "t": 300,
+          "ingresos": 50089.05,
+          "costes": 53385.25,
+          "neto": -3296.2,
+          "acumulado": -9888.6
+        },
+        {
+          "ano": 4,
+          "t": 300,
+          "ingresos": 50089.05,
+          "costes": 53385.25,
+          "neto": -3296.2,
+          "acumulado": -13184.8
+        },
+        {
+          "ano": 5,
+          "t": 300,
+          "ingresos": 50089.05,
+          "costes": 53385.25,
+          "neto": -3296.2,
+          "acumulado": -16481.0
+        }
+      ],
+      "ano_recuperacion": "no alcanzado"
+    },
+    "plano_A_oportunidad": {
+      "filas": [
+        {
+          "ano": 1,
+          "t": 300,
+          "ingresos": 50089.05,
+          "costes": 20000.0,
+          "neto": 30089.05,
+          "acumulado": 30089.05
+        },
+        {
+          "ano": 2,
+          "t": 300,
+          "ingresos": 50089.05,
+          "costes": 20000.0,
+          "neto": 30089.05,
+          "acumulado": 60178.1
+        },
+        {
+          "ano": 3,
+          "t": 300,
+          "ingresos": 50089.05,
+          "costes": 20000.0,
+          "neto": 30089.05,
+          "acumulado": 90267.15
+        },
+        {
+          "ano": 4,
+          "t": 300,
+          "ingresos": 50089.05,
+          "costes": 20000.0,
+          "neto": 30089.05,
+          "acumulado": 120356.2
+        },
+        {
+          "ano": 5,
+          "t": 300,
+          "ingresos": 50089.05,
+          "costes": 20000.0,
+          "neto": 30089.05,
+          "acumulado": 150445.25
+        }
+      ],
+      "ano_recuperacion": 1
+    },
+    "plano_B_documento": {
+      "filas": [
+        {
+          "ano": 1,
+          "t": 300,
+          "ingresos": 61114.05,
+          "costes": 70250.0,
+          "neto": -9135.95,
+          "acumulado": -9135.95
+        },
+        {
+          "ano": 2,
+          "t": 300,
+          "ingresos": 61114.05,
+          "costes": 70250.0,
+          "neto": -9135.95,
+          "acumulado": -18271.9
+        },
+        {
+          "ano": 3,
+          "t": 300,
+          "ingresos": 61114.05,
+          "costes": 70250.0,
+          "neto": -9135.95,
+          "acumulado": -27407.85
+        },
+        {
+          "ano": 4,
+          "t": 300,
+          "ingresos": 61114.05,
+          "costes": 70250.0,
+          "neto": -9135.95,
+          "acumulado": -36543.8
+        },
+        {
+          "ano": 5,
+          "t": 300,
+          "ingresos": 61114.05,
+          "costes": 70250.0,
+          "neto": -9135.95,
+          "acumulado": -45679.75
+        }
+      ],
+      "ano_recuperacion": "no alcanzado"
+    },
+    "plano_B_seis_meses_reales": {
+      "filas": [
+        {
+          "ano": 1,
+          "t": 300,
+          "ingresos": 61114.05,
+          "costes": 53385.25,
+          "neto": 7728.8,
+          "acumulado": 7728.8
+        },
+        {
+          "ano": 2,
+          "t": 300,
+          "ingresos": 61114.05,
+          "costes": 53385.25,
+          "neto": 7728.8,
+          "acumulado": 15457.6
+        },
+        {
+          "ano": 3,
+          "t": 300,
+          "ingresos": 61114.05,
+          "costes": 53385.25,
+          "neto": 7728.8,
+          "acumulado": 23186.4
+        },
+        {
+          "ano": 4,
+          "t": 300,
+          "ingresos": 61114.05,
+          "costes": 53385.25,
+          "neto": 7728.8,
+          "acumulado": 30915.2
+        },
+        {
+          "ano": 5,
+          "t": 300,
+          "ingresos": 61114.05,
+          "costes": 53385.25,
+          "neto": 7728.8,
+          "acumulado": 38644.0
+        }
+      ],
+      "ano_recuperacion": 1
+    },
+    "plano_B_oportunidad": {
+      "filas": [
+        {
+          "ano": 1,
+          "t": 300,
+          "ingresos": 61114.05,
+          "costes": 20000.0,
+          "neto": 41114.05,
+          "acumulado": 41114.05
+        },
+        {
+          "ano": 2,
+          "t": 300,
+          "ingresos": 61114.05,
+          "costes": 20000.0,
+          "neto": 41114.05,
+          "acumulado": 82228.1
+        },
+        {
+          "ano": 3,
+          "t": 300,
+          "ingresos": 61114.05,
+          "costes": 20000.0,
+          "neto": 41114.05,
+          "acumulado": 123342.15
+        },
+        {
+          "ano": 4,
+          "t": 300,
+          "ingresos": 61114.05,
+          "costes": 20000.0,
+          "neto": 41114.05,
+          "acumulado": 164456.2
+        },
+        {
+          "ano": 5,
+          "t": 300,
+          "ingresos": 61114.05,
+          "costes": 20000.0,
+          "neto": 41114.05,
+          "acumulado": 205570.25
+        }
+      ],
+      "ano_recuperacion": 1
+    },
+    "plano_A_documento_compra": {
+      "filas": [
+        {
+          "ano": 1,
+          "t": 300,
+          "ingresos": 50089.05,
+          "costes": 68750.0,
+          "neto": -18660.95,
+          "acumulado": -27160.95
+        },
+        {
+          "ano": 2,
+          "t": 300,
+          "ingresos": 50089.05,
+          "costes": 68750.0,
+          "neto": -18660.95,
+          "acumulado": -45821.9
+        },
+        {
+          "ano": 3,
+          "t": 300,
+          "ingresos": 50089.05,
+          "costes": 68750.0,
+          "neto": -18660.95,
+          "acumulado": -64482.85
+        },
+        {
+          "ano": 4,
+          "t": 300,
+          "ingresos": 50089.05,
+          "costes": 68750.0,
+          "neto": -18660.95,
+          "acumulado": -83143.8
+        },
+        {
+          "ano": 5,
+          "t": 300,
+          "ingresos": 50089.05,
+          "costes": 68750.0,
+          "neto": -18660.95,
+          "acumulado": -101804.75
+        }
+      ],
+      "ano_recuperacion": "no alcanzado"
+    }
+  }
+}

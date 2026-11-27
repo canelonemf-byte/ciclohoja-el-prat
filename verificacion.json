@@ -1,0 +1,1057 @@
+{
+  "meta": {
+    "titulo": "CicloHOJA El Prat · Verificación de cifras (v1.2)",
+    "autor": "Lázaro López Paz, El Prat de Llobregat, Barcelona, España + asistencia de IA",
+    "orcid": "0000-0001-8601-1963",
+    "fecha": "2026-11-22",
+    "naturaleza": "Propuesta ciudadana independiente. No es un documento del Ajuntament del Prat ni de ninguna administración; los organismos citados solo aparecen como partes a las que se propone o consulta.",
+    "version": "1.2-verificacion",
+    "derechos": "Texto original; sin material de terceros copiado. Las fuentes se citan, no se reproducen."
+  },
+  "objetivo": "Comprobar cada cifra clave de CicloHOJA, indicar su fuente y si el recálculo la confirma, y corregir las erróneas.",
+  "datos_clave": [
+    {
+      "id": "escenario_base_v1_2",
+      "cifra": "Escenario BASE v1.2: personal ya contratado (caja incremental 0)",
+      "valor_documento": "D1 decidido",
+      "fuente": "Lázaro López Paz, 22-11-2026: «Son empleados ya contratados»",
+      "recalculo": "año 1 A 30.089,05 €; B 41.114,05 €; equilibrio A 63,0 t, B 48,9 t",
+      "estado": "base_vigente",
+      "nota": "Costes de caja a 300 t: recogida 7.500 + transporte 4.500 + astilladora 2.500 + seguro 5.500 = 20.000 €. Las vistas con personal del documento (50.250 €) y 6 meses (33.385,25 €) se mantienen como coste de oportunidad, no como caja."
+    },
+    {
+      "id": "ingresos_v2x",
+      "cifra": "Ingresos v2.x a 300 t",
+      "valor_documento": "51.463,50 €",
+      "fuente": "Documento de Lázaro (E2, pendiente de verificar); infografía",
+      "recalculo": "51.463,50 €",
+      "estado": "aritmética_correcta_concepto_erróneo",
+      "nota": "36.750 + 1.633,50 + 13.080. Suma 70 % + 45 % = 115 % de la misma masa: no es válida."
+    },
+    {
+      "id": "costes_v2x",
+      "cifra": "Costes anuales a 300 t",
+      "valor_documento": "70.250 € (gráfico 70,2 k)",
+      "fuente": "Documento de Lázaro (E2, pendiente de verificar); gráfico turnos",
+      "recalculo": "70.250,00 €",
+      "estado": "confirmado",
+      "nota": "Personal 50.250 + recogida 7.500 + transporte 4.500 + astilladora 2.500 + seguro 5.500."
+    },
+    {
+      "id": "neto_v2x",
+      "cifra": "Resultado anual v2.x a 300 t",
+      "valor_documento": "−18,8 k €",
+      "fuente": "gráfico turnos extra",
+      "recalculo": "-18.786,50 €",
+      "estado": "confirmado",
+      "nota": "−18.786,50 €."
+    },
+    {
+      "id": "equilibrio_409_5",
+      "cifra": "Punto de equilibrio infografía",
+      "valor_documento": "409,5 t",
+      "fuente": "infografía",
+      "recalculo": "409,5 t",
+      "estado": "erróneo",
+      "nota": "Se obtiene dividiendo costes totales entre ingreso/t, tratando recogida y transporte (40 €/t) como fijos. Con costes variables: 442,8 t (aun con el 115 %)."
+    },
+    {
+      "id": "lectura_A",
+      "cifra": "Ingresos lectura A (300 t)",
+      "valor_documento": "50.089,05 €",
+      "fuente": "auditoría v1.1",
+      "recalculo": "50.089,05 €",
+      "estado": "reproducido",
+      "nota": "Reconstrucción: astilla 300×0,70×0,70×175 = 25.725; compost 90×0,45×12,10 = 490,05; ahorro 300×95 − 90×51,40 = 23.874. A confirmar por Lázaro que esta es su definición."
+    },
+    {
+      "id": "lectura_B",
+      "cifra": "Ingresos lectura B (300 t)",
+      "valor_documento": "61.114,05 €",
+      "fuente": "auditoría v1.1",
+      "recalculo": "61.114,05 €",
+      "estado": "reproducido",
+      "nota": "Igual que A pero astilla sin merma: 300×0,70×175 = 36.750. A confirmar."
+    },
+    {
+      "id": "equilibrio_A",
+      "cifra": "Equilibrio lectura A + personal documento",
+      "valor_documento": "458,8 t",
+      "fuente": "auditoría v1.1",
+      "recalculo": "458,8 t",
+      "estado": "confirmado",
+      "nota": "Fijos 58.250 €; margen 126,96 €/t."
+    },
+    {
+      "id": "ano1_A",
+      "cifra": "Año 1 lectura A + personal documento",
+      "valor_documento": "−20.160,95 €",
+      "fuente": "auditoría v1.1",
+      "recalculo": "-20.160,95 €",
+      "estado": "confirmado_con_matiz",
+      "nota": "La cifra NO incluye los 1.000 €/año de capex anualizado que cita la auditoría. Si se incluyen: -21.160,95 € y equilibrio 466,7 t."
+    },
+    {
+      "id": "interpolacion",
+      "cifra": "Equilibrio por interpolación 500–600 t (gráfico)",
+      "valor_documento": "530,9 t",
+      "fuente": "auditoría v1.1",
+      "recalculo": "530,9 t",
+      "estado": "confirmado",
+      "nota": "500 + 100×3,0/9,7."
+    },
+    {
+      "id": "grafico_turnos",
+      "cifra": "Gráfico turnos extra 420/500/600 t",
+      "valor_documento": "−9,5 / −3,0 / +6,7 k €",
+      "fuente": "gráfico",
+      "recalculo": "no reproducible",
+      "estado": "inconsistente",
+      "nota": "Con las fórmulas v2.x saldría −3,0 / +7,5 / +20,7 k €; el gráfico incluye costes de turnos extra no documentados (≈6,5 / 10,5 / 14,0 k € implícitos). Contradice el equilibrio de 409,5 t."
+    },
+    {
+      "id": "payback_ano4",
+      "cifra": "Retorno positivo en año 4 (+703,75 €)",
+      "valor_documento": "+703,75 €",
+      "fuente": "infografía",
+      "recalculo": "no reproducible",
+      "estado": "no_válido",
+      "nota": "No se reproduce con ninguna combinación de los parámetros facilitados. Con lectura A + personal documento no se recupera en 5 años (ni plano ni creciendo 300→600)."
+    },
+    {
+      "id": "personal_documento",
+      "cifra": "Personal total",
+      "valor_documento": "50.250 €",
+      "fuente": "Documento de Lázaro (E2, pendiente de verificar)",
+      "recalculo": "50.250,00 €",
+      "estado": "confirmado_suma",
+      "nota": "17.900 + 15.850 + 5.500 + 11.000."
+    },
+    {
+      "id": "personal_6m",
+      "cifra": "Personal con 6 meses reales",
+      "valor_documento": "33.385,25 €",
+      "fuente": "auditoría v1.1",
+      "recalculo": "33.385,25 €",
+      "estado": "confirmado",
+      "nota": "35.839×0,5×6/12 = 8.959,75; 31.702×0,5×6/12 = 7.925,50; + 5.500 + 11.000. Diferencia 16.864,75 €."
+    },
+    {
+      "id": "personal_redondeos",
+      "cifra": "Redondeos de personal",
+      "valor_documento": "17.900 / 15.850 / 5.500 / 11.000",
+      "fuente": "Documento de Lázaro (E2, pendiente de verificar)",
+      "recalculo": "17.919,50 / 15.851,00 / 5.484,33 / 11.050,67",
+      "estado": "redondeo",
+      "nota": "Con bases exactas el total a 6 meses sería 33.420,25 €."
+    },
+    {
+      "id": "bases_salariales",
+      "cifra": "Bases anuales oficial 16.453 € y peón 16.576 €",
+      "valor_documento": "16.453 / 16.576 €",
+      "fuente": "Documento de Lázaro (E2, pendiente de verificar)",
+      "recalculo": "SMI 2025 = 1.184 €×14 = 16.576 €",
+      "estado": "riesgo",
+      "nota": "La base del peón coincide con el SMI 2025 (RD 87/2025, BOE-A-2025-2576); la del oficial (16.453 €) es inferior al SMI 2025. No constan cotizaciones a cargo de la empresa: el coste de personal está infravalorado."
+    },
+    {
+      "id": "presupuesto",
+      "cifra": "Presupuesto 78.750 € y techo 84.350 €",
+      "valor_documento": "78.750 / 84.350 €",
+      "fuente": "auditoría v1.1",
+      "recalculo": "78.750 = 70.250 + 8.500 (capex); 84.350 − 78.750 = 5.600",
+      "estado": "confirmado_sin_soporte",
+      "nota": "La reserva de 5.600 € no sale de ningún cálculo y no hay presupuestos de proveedores."
+    },
+    {
+      "id": "ahorro_neto",
+      "cifra": "Ahorro neto 43,60 €/t",
+      "valor_documento": "43,60 €/t",
+      "fuente": "Documento de Lázaro (E2, pendiente de verificar)",
+      "recalculo": "95,00 − 51,40 = 43,60",
+      "estado": "aritmética_correcta",
+      "nota": "El 95 €/t y el 51,40 €/t no están verificados en fuente pública."
+    },
+    {
+      "id": "coste_evitado_linea_base",
+      "cifra": "Coste evitado 95 €/t (vertedero/incineración)",
+      "valor_documento": "95 €/t",
+      "fuente": "Documento de Lázaro (E2, pendiente de verificar)",
+      "recalculo": "SIN FUENTE",
+      "estado": "riesgo_alto",
+      "nota": "El AMB ya contrata el tratamiento de la fracción vegetal municipal (CER 200201, incluye hojas) de los municipios metropolitanos, El Prat incluido, a un precio máximo de licitación de 32,74 €/t sin IVA (exp. 905451/26). Si la hoja ya va a esa vía, el coste evitado real sería ≤ 32,74 €/t (y lo paga el AMB), no 95 €/t. Con 32,74 €/t el equilibrio sube a 900,3 t (personal documento) o 639,6 t (6 meses); con 0 €/t, a 1.822,4 t."
+    },
+    {
+      "id": "impuesto_vertido",
+      "cifra": "Impuesto estatal 40 €/t vertedero, 20 €/t incineración",
+      "valor_documento": "40 / 20 €/t",
+      "fuente": "auditoría v1.1",
+      "recalculo": "Ley 7/2022 art. 93.1.a.1.º y 93.1.d.1.º",
+      "estado": "verificado_con_matiz",
+      "nota": "40 €/t residuos municipales en vertedero no peligrosos; 20 €/t incineración D10; 15 €/t si es incineración R01 (art. 93.1.e). Son los tipos estatales; en Cataluña rige el impuesto cedido (fila siguiente)."
+    },
+    {
+      "id": "impuesto_cedit_cat_2026",
+      "cifra": "Impuesto cedido de residuos en Cataluña 2026–2031",
+      "valor_documento": "no citado en el documento",
+      "fuente": "ARC, tabla de tipos 2026–2031",
+      "recalculo": "ARC, «Tipus gravamen impost cedit de residus 2026-2031»; Decret llei 3/2026, de 24 de març",
+      "estado": "verificado",
+      "nota": "Desde el 26-3-2026: depósito y incineración D10 de residuos municipales 75 €/t (rechazo 56,25 €/t); incineración R01 37,50 €/t (rechazo 18,75 €/t). Sube cada año hasta 100 €/t (rechazo 75 €/t) a partir de 2031; R01 hasta 50 / 25 €/t. Hasta el 25-3-2026: 70 / 52,50 €/t. Solo afecta al coste evitado si hoy la hoja acaba en vertedero o incineración, lo que no está documentado."
+    },
+    {
+      "id": "arbolado",
+      "cifra": "Más de 15.000 árboles",
+      "valor_documento": ">15.000",
+      "fuente": "Documento de Lázaro (E2, pendiente de verificar)",
+      "recalculo": "elprat.cat: «més de 15.000 arbres urbans»",
+      "estado": "verificado",
+      "nota": "Las Directrius de Manteniment de l'Arbrat Viari (2019, aprobadas JGL 8-6-2020) indican que el plátano es casi una cuarta parte del arbolado viario inventariado."
+    },
+    {
+      "id": "masa_300t",
+      "cifra": "300 t/temporada de hoja",
+      "valor_documento": "300 t",
+      "fuente": "Documento de Lázaro (E2, pendiente de verificar)",
+      "recalculo": "no verificado",
+      "estado": "pendiente",
+      "nota": "No hay pesadas reales (auditoría v1.1). Sin dato público localizado para El Prat. La unidad NO está definida: no consta si son t frescas (tal como se recogen), secas o mezcla con poda. Estimación v1.2c (arbolado/informe.md): hoja fresca recogible sobre viario 20–58 t de media según la copa por satélite (P5–P95 entre 12 y 84 t) y 98–135 t con kg/árbol de Vitoria-Gasteiz; 300 t no se alcanza en ningún escenario (P < 0,1 %)."
+    },
+    {
+      "id": "lotes_sql",
+      "cifra": "LOT-2026-001..003 (42,5 / 38,0 / 45,0 t)",
+      "valor_documento": "125,5 t",
+      "fuente": "SQL de Lázaro",
+      "recalculo": "no verificado",
+      "estado": "ejemplo",
+      "nota": "La auditoría dice que no hay pesadas reales: se tratan como ejemplo hasta que Lázaro lo confirme."
+    },
+    {
+      "id": "p_ast",
+      "cifra": "Precio astilla 175 €/t",
+      "valor_documento": "175 €/t",
+      "fuente": "Documento de Lázaro (E2, pendiente de verificar)",
+      "recalculo": "no verificado",
+      "estado": "riesgo_alto",
+      "nota": "Según el índice AVEBIOM de astilla (leído a través del buscador; no pude descargar el PDF), el precio medio 2025 al consumidor fue 146,41 €/t con IVA y transporte, para astilla de madera A1/A2 ISO 17225-4 con H < 35 %. La hoja no puede venderse como esa astilla: la ISO 17225-4 solo admite madera (tronco, árbol entero, restos forestales, residuos de madera no tratada) y limita la ceniza a ≤ 1,5 % (A1/A2) o ≤ 3,0 % (B1/B2) en base seca (ficha TFZ Bayern 23BKu001, 2023), mientras que la hoja tiene 4,8–13,1 % (Pňakovič y Dzurenda 2015) y 11,15 % en pellet de plátano (Mudryk et al. 2021). En v1.2c la hoja va entera a compost y la astilla queda solo para poda leñosa medida aparte."
+    },
+    {
+      "id": "p_comp",
+      "cifra": "Precio compost 12,10 €/t",
+      "valor_documento": "12,10 €/t",
+      "fuente": "Documento de Lázaro (E2, pendiente de verificar)",
+      "recalculo": "rango público 5–15 €/t",
+      "estado": "plausible",
+      "nota": "Referencia: preus públics del Consorci del Bages 2026 (BOP 30-1-2026): compost agricultura a granel 5 €/t; horticultura sobre vehículo 15 €/t. No es una tarifa del AMB."
+    },
+    {
+      "id": "pci_formula",
+      "cifra": "PCI(H) = PCS(1−H) − 2,447·H",
+      "valor_documento": "PCS 18,5 MJ/kg",
+      "fuente": "Documento de Lázaro (E2, pendiente de verificar)",
+      "recalculo": "ISO 18125:2017",
+      "estado": "corregir",
+      "nota": "La norma aplica q_net,ar = q_net,d·(1 − 0,01M) − 0,02443·M: parte del PCI en base seca, no del PCS, y usa 2,443. Con la fórmula del documento, la hoja de plátano a H = 12,2 % daría 15,94 MJ/kg; el valor medido en pellets de hoja de plátano (Mudryk et al., Energies 2021, 14, 818) es 14,99 MJ/kg (≈ 6 % menos). Ese estudio mide cenizas de 11,15 % en base seca."
+    },
+    {
+      "id": "damm_caldera",
+      "cifra": "Caldera Damm 9,91 MW",
+      "valor_documento": "9,91 MW",
+      "fuente": "Documento de Lázaro (E2, pendiente de verificar)",
+      "recalculo": "no verificado",
+      "estado": "no_verificado",
+      "nota": "Las fuentes públicas de Damm describen una cogeneración con turbina de gas de 10,3 MW y trigeneración con biogás en El Prat; no se ha encontrado una caldera de biomasa. Sin acuerdo con Damm."
+    },
+    {
+      "id": "tarifa_ecoparc",
+      "cifra": "Tarifa Ecoparc Zona Franca 51,40 €/t",
+      "valor_documento": "51,40 €/t",
+      "fuente": "Documento de Lázaro (E2, pendiente de verificar)",
+      "recalculo": "no localizada",
+      "estado": "no_verificado",
+      "nota": "No se ha localizado en fuente pública del AMB."
+    }
+  ],
+  "inconsistencias": [
+    {
+      "id": "I1",
+      "descripcion": "70 % + 45 % sumados sobre la misma masa (115 %)",
+      "valor_documento": "51.463,50 €",
+      "valor_corregido": "lectura A 50.089,05 € / lectura B 61.114,05 €"
+    },
+    {
+      "id": "I2",
+      "descripcion": "Equilibrio con costes variables tratados como fijos",
+      "valor_documento": "409,5 t",
+      "valor_corregido": "458,8 t (lectura A, personal documento)"
+    },
+    {
+      "id": "I3",
+      "descripcion": "Retorno en año 4 (+703,75 €) no reproducible",
+      "valor_documento": "año 4",
+      "valor_corregido": "no se recupera en 5 años con lectura A + personal documento"
+    },
+    {
+      "id": "I4",
+      "descripcion": "Gráfico de turnos extra incompatible con 409,5 t",
+      "valor_documento": "−9,5 k € a 420 t",
+      "valor_corregido": "cruce por cero ≈ 530,9 t según el propio gráfico"
+    },
+    {
+      "id": "I5",
+      "descripcion": "Personal «50 % × 6 meses» calculado como año completo",
+      "valor_documento": "50.250 €",
+      "valor_corregido": "33.385,25 €"
+    },
+    {
+      "id": "I6",
+      "descripcion": "Gráfico de sensibilidad: puntos de precio con el método «todo fijo»",
+      "valor_documento": "150 €/t → 456,0 t; 200 €/t → 371,6 t",
+      "valor_corregido": "150 €/t → 507,8 t; 200 €/t → 418,4 t (lectura A)"
+    },
+    {
+      "id": "I7",
+      "descripcion": "Puntos de humedad del gráfico (453,4 / 507,7 / 558,2 t) no reproducibles: falta la humedad de cada punto",
+      "valor_documento": "453,4 / 507,7 / 558,2 t",
+      "valor_corregido": "ver tabla de sensibilidad a H (supuesto H_ref = 0,35)"
+    },
+    {
+      "id": "I8",
+      "descripcion": "−20.160,95 € no incluye el capex anualizado de 1.000 €/año que se menciona",
+      "valor_documento": "−20.160,95 €",
+      "valor_corregido": "-21.160,95 €"
+    },
+    {
+      "id": "I9",
+      "descripcion": "Regla de lotes sin definir para H ≤ 35 % e impropios entre 2 % y 3 %",
+      "valor_documento": "",
+      "valor_corregido": "se marca «revision_manual» (decisión D6)"
+    },
+    {
+      "id": "I10",
+      "descripcion": "Objetivo de impropios < 5 % frente a rechazo > 3 %",
+      "valor_documento": "5 % / 3 %",
+      "valor_corregido": "el umbral operativo efectivo es 3 % (AMB admite ≤ 5 % para fracción vegetal)"
+    },
+    {
+      "id": "I11",
+      "descripcion": "Fórmula PCI con PCS en lugar de PCI seco",
+      "valor_documento": "PCS 18,5; 2,447",
+      "valor_corregido": "usar PCI seco medido y 2,443 (ISO 18125)"
+    },
+    {
+      "id": "I12",
+      "descripcion": "Bases salariales sin cotizaciones empresariales y una por debajo del SMI 2025",
+      "valor_documento": "16.453 €",
+      "valor_corregido": "pendiente de convenio/tabla salarial real"
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "F20",
+      "titulo": "ARC, Tipus gravamen impost cedit de residus 2026-2031 (Decret llei 3/2026)",
+      "ref": "residus.gencat.cat",
+      "url": "https://residus.gencat.cat/web/.content/home/consultes_i_tramits_-_nou/impost_cedit_residus/tipus_impositius_impost_cedit_residus_2026_2031.pdf",
+      "uso": "tipos del impuesto cedido 2026–2031"
+    },
+    {
+      "id": "F21",
+      "titulo": "TFZ Bayern, Merkblatt 23BKu001 «Qualitätshackschnitzel nach DIN EN ISO 17225-4» (2023)",
+      "ref": "TFZ",
+      "url": "https://www.tfz.bayern.de/mam/cms08/biogenefestbrennstoffe/dateien/23bku001_mb_spezifikationen_holzhackschnitzel_a.pdf",
+      "uso": "origen y ceniza máxima de la astilla A1/A2/B1/B2"
+    },
+    {
+      "id": "F22",
+      "titulo": "Pňakovič y Dzurenda 2015, BioResources 10(3):5563-5572",
+      "ref": "doi 10.15376/biores.10.3.5563-5572",
+      "url": "https://doi.org/10.15376/biores.10.3.5563-5572",
+      "uso": "ceniza de hoja 4,8–13,1 % base seca; humedad al caer 36,1–46,9 %"
+    },
+    {
+      "id": "F1",
+      "titulo": "Ley 7/2022, de residuos y suelos contaminados para una economía circular",
+      "ref": "BOE-A-2022-5809",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-5809",
+      "uso": "arts. 4, 5, 11.3, 11.4, 25, 28, 93"
+    },
+    {
+      "id": "F2",
+      "titulo": "AMB, plec tècnic servei de tractament de la fracció vegetal (exp. 905451/26)",
+      "ref": "contractaciopublica.cat doc. 302601953",
+      "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302601953/FC93F5E7DFD68DA43B394AB9D5EF76BF",
+      "uso": "CER 200201, hojas incluidas, impropios ≤ 5 %, El Prat en el ámbito"
+    },
+    {
+      "id": "F3",
+      "titulo": "AMB, plec administratiu del mismo expediente",
+      "ref": "contractaciopublica.cat doc. 302601952",
+      "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302601952/BAB2F1E0BDE82DCE3E975F7C2857BD1A",
+      "uso": "precio máximo 32,74 €/t sin IVA; presupuesto 949.509,10 €; 2 años + 2 prórrogas"
+    },
+    {
+      "id": "F4",
+      "titulo": "Ajuntament del Prat, «L'arbrat i el verd urbà»",
+      "ref": "elprat.cat",
+      "url": "https://www.elprat.cat/el-prat-ciutat-i-territori/emergencia-climatica/biodiversitat-i-verd-urba/larbrat-i-el-verd-urba",
+      "uso": "más de 15.000 árboles urbanos"
+    },
+    {
+      "id": "F5",
+      "titulo": "Certificado JGL 8-6-2020, Directrius de Manteniment de l'Arbrat Viari",
+      "ref": "seu-e.cat exp. 6353/2018",
+      "url": "https://seu-e.cat/documents/1389630/9117304/Directrius+de+Manteniment+de+l%E2%80%99Arbrat+Viari+del+municipi/b78e3da7-e91e-468e-9fe7-640b29a16ee1",
+      "uso": "plátano ≈ 1/4 del arbolado viario"
+    },
+    {
+      "id": "F6",
+      "titulo": "ISO 18125:2017 Biocombustibles sólidos. Determinación del poder calorífico",
+      "ref": "ISO 18125:2017",
+      "url": "https://webstore.ansi.org/preview-pages/ISO/preview_ISO+18125-2017.pdf",
+      "uso": "fórmula PCI en base húmeda"
+    },
+    {
+      "id": "F7",
+      "titulo": "Mudryk et al. (2021) Evaluation of Urban Tree Leaf Biomass…, Energies 14(4) 818",
+      "ref": "doi:10.3390/en14040818",
+      "url": "https://doi.org/10.3390/en14040818",
+      "uso": "PCI y cenizas de hoja de plátano"
+    },
+    {
+      "id": "F8",
+      "titulo": "Nurmatov et al. (2016) High-Quality Solid Fuel Production from Leaf Litter of Urban Street Trees, Sustainability 8(12) 1249",
+      "ref": "doi:10.3390/su8121249",
+      "url": "https://doi.org/10.3390/su8121249",
+      "uso": "cenizas 21,6–40,1 % MS en hoja barrida; 12,0–21,7 % aspirada"
+    },
+    {
+      "id": "F9",
+      "titulo": "Real Decreto 87/2025, SMI 2025",
+      "ref": "BOE-A-2025-2576",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-2576",
+      "uso": "1.184 €/mes"
+    },
+    {
+      "id": "F10",
+      "titulo": "Consorci del Bages, Ordenança fiscal núm. 2 (BOP Barcelona 30-1-2026)",
+      "ref": "CVE 202610018434",
+      "url": "https://bop.diba.cat/anuncio/descargar-pdf/3891554",
+      "uso": "precios de compost 5–15 €/t (referencia, no AMB)"
+    },
+    {
+      "id": "F11",
+      "titulo": "Damm: información corporativa y nota de prensa 21-5-2025",
+      "ref": "dammcorporate.com",
+      "url": "https://www.dammcorporate.com/es/damm-evita-la-emision-de-5000-toneladas-de-co2-anuales-con-el-uso-del-biogas",
+      "uso": "cogeneración gas 10,3 MW y biogás; sin caldera de biomasa localizada"
+    },
+    {
+      "id": "F12",
+      "titulo": "AVEBIOM, Índice de precios de astilla",
+      "ref": "avebiom.org",
+      "url": "https://avebiom.org/actividades/indice-de-precios-biocombustibles-solidos/",
+      "uso": "146,41 €/t media 2025 (verificación parcial, PDF no descargable)"
+    }
+  ],
+  "tareas": [
+    "Lázaro confirma las definiciones de las lecturas A y B",
+    "Lázaro confirma el origen de LOT-2026-001..003",
+    "Obtener la línea base real de la hoja (destino y coste actuales)"
+  ],
+  "riesgos": [
+    "coste evitado sobrevalorado",
+    "precio de astilla optimista",
+    "calidad de la hoja como combustible"
+  ],
+  "escenario_base": {
+    "modo_personal": "oportunidad",
+    "fuente_decision": "Lázaro López Paz, 22-11-2026: «Son empleados ya contratados»",
+    "ano1_A": 30089.05,
+    "equilibrio_A_t": 63.0,
+    "precio_astilla_minimo_A": -29.69,
+    "flujo_plano_A": {
+      "filas": [
+        {
+          "ano": 1,
+          "t": 300,
+          "ingresos": 50089.05,
+          "costes": 20000.0,
+          "neto": 30089.05,
+          "acumulado": 30089.05
+        },
+        {
+          "ano": 2,
+          "t": 300,
+          "ingresos": 50089.05,
+          "costes": 20000.0,
+          "neto": 30089.05,
+          "acumulado": 60178.1
+        },
+        {
+          "ano": 3,
+          "t": 300,
+          "ingresos": 50089.05,
+          "costes": 20000.0,
+          "neto": 30089.05,
+          "acumulado": 90267.15
+        },
+        {
+          "ano": 4,
+          "t": 300,
+          "ingresos": 50089.05,
+          "costes": 20000.0,
+          "neto": 30089.05,
+          "acumulado": 120356.2
+        },
+        {
+          "ano": 5,
+          "t": 300,
+          "ingresos": 50089.05,
+          "costes": 20000.0,
+          "neto": 30089.05,
+          "acumulado": 150445.25
+        }
+      ],
+      "ano_recuperacion": 1
+    },
+    "flujo_crecimiento_A": {
+      "filas": [
+        {
+          "ano": 1,
+          "t": 300,
+          "ingresos": 50089.05,
+          "costes": 20000.0,
+          "neto": 30089.05,
+          "acumulado": 30089.05
+        },
+        {
+          "ano": 2,
+          "t": 375,
+          "ingresos": 62611.31,
+          "costes": 23750.0,
+          "neto": 38861.31,
+          "acumulado": 68950.36
+        },
+        {
+          "ano": 3,
+          "t": 450,
+          "ingresos": 75133.57,
+          "costes": 27250.0,
+          "neto": 47883.57,
+          "acumulado": 116833.94
+        },
+        {
+          "ano": 4,
+          "t": 525,
+          "ingresos": 87655.84,
+          "costes": 31000.0,
+          "neto": 56655.84,
+          "acumulado": 173489.77
+        },
+        {
+          "ano": 5,
+          "t": 600,
+          "ingresos": 100178.1,
+          "costes": 34500.0,
+          "neto": 65678.1,
+          "acumulado": 239167.88
+        }
+      ],
+      "ano_recuperacion": 1
+    },
+    "ano1_B": 41114.05,
+    "equilibrio_B_t": 48.9,
+    "precio_astilla_minimo_B": -20.78,
+    "flujo_plano_B": {
+      "filas": [
+        {
+          "ano": 1,
+          "t": 300,
+          "ingresos": 61114.05,
+          "costes": 20000.0,
+          "neto": 41114.05,
+          "acumulado": 41114.05
+        },
+        {
+          "ano": 2,
+          "t": 300,
+          "ingresos": 61114.05,
+          "costes": 20000.0,
+          "neto": 41114.05,
+          "acumulado": 82228.1
+        },
+        {
+          "ano": 3,
+          "t": 300,
+          "ingresos": 61114.05,
+          "costes": 20000.0,
+          "neto": 41114.05,
+          "acumulado": 123342.15
+        },
+        {
+          "ano": 4,
+          "t": 300,
+          "ingresos": 61114.05,
+          "costes": 20000.0,
+          "neto": 41114.05,
+          "acumulado": 164456.2
+        },
+        {
+          "ano": 5,
+          "t": 300,
+          "ingresos": 61114.05,
+          "costes": 20000.0,
+          "neto": 41114.05,
+          "acumulado": 205570.25
+        }
+      ],
+      "ano_recuperacion": 1
+    },
+    "flujo_crecimiento_B": {
+      "filas": [
+        {
+          "ano": 1,
+          "t": 300,
+          "ingresos": 61114.05,
+          "costes": 20000.0,
+          "neto": 41114.05,
+          "acumulado": 41114.05
+        },
+        {
+          "ano": 2,
+          "t": 375,
+          "ingresos": 76392.56,
+          "costes": 23750.0,
+          "neto": 52642.56,
+          "acumulado": 93756.61
+        },
+        {
+          "ano": 3,
+          "t": 450,
+          "ingresos": 91671.07,
+          "costes": 27250.0,
+          "neto": 64421.07,
+          "acumulado": 158177.69
+        },
+        {
+          "ano": 4,
+          "t": 525,
+          "ingresos": 106949.59,
+          "costes": 31000.0,
+          "neto": 75949.59,
+          "acumulado": 234127.27
+        },
+        {
+          "ano": 5,
+          "t": 600,
+          "ingresos": 122228.1,
+          "costes": 34500.0,
+          "neto": 87728.1,
+          "acumulado": 321855.38
+        }
+      ],
+      "ano_recuperacion": 1
+    },
+    "coste_evitado_casos": [
+      {
+        "caso": "documento_95",
+        "coste_evitado": 95.0,
+        "ano1_A": 30089.05,
+        "equilibrio_A_t": 63.0,
+        "precio_astilla_minimo_A": -29.69,
+        "viable_300t_A": "sí",
+        "ano1_B": 41114.05,
+        "equilibrio_B_t": 48.9,
+        "precio_astilla_minimo_B": -20.78,
+        "viable_300t_B": "sí"
+      },
+      {
+        "caso": "contrato_amb_32_74",
+        "coste_evitado": 32.74,
+        "ano1_A": 11411.05,
+        "equilibrio_A_t": 123.6,
+        "precio_astilla_minimo_A": 97.37,
+        "viable_300t_A": "sí",
+        "ano1_B": 22436.05,
+        "equilibrio_B_t": 78.9,
+        "precio_astilla_minimo_B": 68.16,
+        "viable_300t_B": "sí"
+      },
+      {
+        "caso": "cero",
+        "coste_evitado": 0.0,
+        "ano1_A": 1589.05,
+        "equilibrio_A_t": 250.3,
+        "precio_astilla_minimo_A": 164.19,
+        "viable_300t_A": "sí",
+        "ano1_B": 12614.05,
+        "equilibrio_B_t": 116.4,
+        "precio_astilla_minimo_B": 114.93,
+        "viable_300t_B": "sí"
+      }
+    ],
+    "masa_estimada_recogible": [
+      {
+        "nivel": "viario_chm3m",
+        "t": 28.6,
+        "ano1_A_ce95": -4368.84,
+        "ano1_B_ce95": -3317.79,
+        "ano1_A_ce32_74": -6149.48,
+        "ano1_B_ce32_74": -5098.43,
+        "ano1_A_ce0": -7085.84,
+        "ano1_B_ce0": -6034.79
+      },
+      {
+        "nivel": "viario_chm3m_franja_estrecha",
+        "t": 20.4,
+        "ano1_A_ce95": -5409.94,
+        "ano1_B_ce95": -4660.24,
+        "ano1_A_ce32_74": -6680.05,
+        "ano1_B_ce32_74": -5930.35,
+        "ano1_A_ce0": -7347.94,
+        "ano1_B_ce0": -6598.24
+      },
+      {
+        "nivel": "viario_chm3m_franja_ancha",
+        "t": 40.2,
+        "ano1_A_ce95": -2896.07,
+        "ano1_B_ce95": -1418.72,
+        "ano1_A_ce32_74": -5398.92,
+        "ano1_B_ce32_74": -3921.57,
+        "ano1_A_ce0": -6715.07,
+        "ano1_B_ce0": -5237.72
+      },
+      {
+        "nivel": "viario_chm2m",
+        "t": 41.2,
+        "ano1_A_ce95": -2769.1,
+        "ano1_B_ce95": -1255.0,
+        "ano1_A_ce32_74": -5334.22,
+        "ano1_B_ce32_74": -3820.12,
+        "ano1_A_ce0": -6683.1,
+        "ano1_B_ce0": -5169.0
+      },
+      {
+        "nivel": "viario_chm2m_franja_ancha",
+        "t": 57.8,
+        "ano1_A_ce95": -661.51,
+        "ano1_B_ce95": 1462.64,
+        "ano1_A_ce32_74": -4260.14,
+        "ano1_B_ce32_74": -2135.99,
+        "ano1_A_ce0": -6152.51,
+        "ano1_B_ce0": -4028.36
+      },
+      {
+        "nivel": "por_arbol_ratio_directrius_9_hab",
+        "t": 98.0,
+        "ano1_A_ce95": 4442.42,
+        "ano1_B_ce95": 8043.92,
+        "ano1_A_ce32_74": -1659.06,
+        "ano1_B_ce32_74": 1942.44,
+        "ano1_A_ce0": -4867.58,
+        "ano1_B_ce0": -1266.08
+      },
+      {
+        "nivel": "por_arbol_osm_en_viario",
+        "t": 135.1,
+        "ano1_A_ce95": 9152.77,
+        "ano1_B_ce95": 14117.69,
+        "ano1_A_ce32_74": 741.44,
+        "ano1_B_ce32_74": 5706.37,
+        "ano1_A_ce0": -3681.73,
+        "ano1_B_ce0": 1283.19
+      }
+    ],
+    "lineas_separadas": {
+      "hoja": [
+        {
+          "coste_evitado": 95.0,
+          "tarifa": "ecoparc_51_40_E2",
+          "equilibrio_t": 608.1,
+          "margen_t": 9.045,
+          "ano1_300_t_proyecto": -2786.5,
+          "ano1_viario_chm3m": -5241.31,
+          "ano1_viario_chm3m_franja_estrecha": -5315.48,
+          "ano1_viario_chm3m_franja_ancha": -5136.39,
+          "ano1_viario_chm2m": -5127.35,
+          "ano1_viario_chm2m_franja_ancha": -4977.2,
+          "ano1_por_arbol_ratio_directrius_9_hab": -4613.59,
+          "ano1_por_arbol_osm_en_viario": -4278.02
+        },
+        {
+          "coste_evitado": 95.0,
+          "tarifa": "amb_vegetal_32_74",
+          "equilibrio_t": 198.5,
+          "margen_t": 27.705,
+          "ano1_300_t_proyecto": 2811.5,
+          "ano1_viario_chm3m": -4707.64,
+          "ano1_viario_chm3m_franja_estrecha": -4934.82,
+          "ano1_viario_chm3m_franja_ancha": -4386.26,
+          "ano1_viario_chm2m": -4358.55,
+          "ano1_viario_chm2m_franja_ancha": -3898.65,
+          "ano1_por_arbol_ratio_directrius_9_hab": -2784.91,
+          "ano1_por_arbol_osm_en_viario": -1757.05
+        },
+        {
+          "coste_evitado": 32.74,
+          "tarifa": "ecoparc_51_40_E2",
+          "equilibrio_t": Infinity,
+          "margen_t": -53.215,
+          "ano1_300_t_proyecto": -21464.5,
+          "ano1_viario_chm3m": -7021.95,
+          "ano1_viario_chm3m_franja_estrecha": -6585.59,
+          "ano1_viario_chm3m_franja_ancha": -7639.24,
+          "ano1_viario_chm2m": -7692.46,
+          "ano1_viario_chm2m_franja_ancha": -8575.83,
+          "ano1_por_arbol_ratio_directrius_9_hab": -10715.07,
+          "ano1_por_arbol_osm_en_viario": -12689.35
+        },
+        {
+          "coste_evitado": 32.74,
+          "tarifa": "amb_vegetal_32_74",
+          "equilibrio_t": Infinity,
+          "margen_t": -34.555,
+          "ano1_300_t_proyecto": -15866.5,
+          "ano1_viario_chm3m": -6488.27,
+          "ano1_viario_chm3m_franja_estrecha": -6204.92,
+          "ano1_viario_chm3m_franja_ancha": -6889.11,
+          "ano1_viario_chm2m": -6923.67,
+          "ano1_viario_chm2m_franja_ancha": -7497.28,
+          "ano1_por_arbol_ratio_directrius_9_hab": -8886.39,
+          "ano1_por_arbol_osm_en_viario": -10168.38
+        },
+        {
+          "coste_evitado": 0.0,
+          "tarifa": "ecoparc_51_40_E2",
+          "equilibrio_t": Infinity,
+          "margen_t": -85.955,
+          "ano1_300_t_proyecto": -31286.5,
+          "ano1_viario_chm3m": -7958.31,
+          "ano1_viario_chm3m_franja_estrecha": -7253.48,
+          "ano1_viario_chm3m_franja_ancha": -8955.39,
+          "ano1_viario_chm2m": -9041.35,
+          "ano1_viario_chm2m_franja_ancha": -10468.2,
+          "ano1_por_arbol_ratio_directrius_9_hab": -13923.59,
+          "ano1_por_arbol_osm_en_viario": -17112.52
+        },
+        {
+          "coste_evitado": 0.0,
+          "tarifa": "amb_vegetal_32_74",
+          "equilibrio_t": Infinity,
+          "margen_t": -67.295,
+          "ano1_300_t_proyecto": -25688.5,
+          "ano1_viario_chm3m": -7424.64,
+          "ano1_viario_chm3m_franja_estrecha": -6872.82,
+          "ano1_viario_chm3m_franja_ancha": -8205.26,
+          "ano1_viario_chm2m": -8272.55,
+          "ano1_viario_chm2m_franja_ancha": -9389.65,
+          "ano1_por_arbol_ratio_directrius_9_hab": -12094.91,
+          "ano1_por_arbol_osm_en_viario": -14591.55
+        }
+      ],
+      "poda_marginal": [
+        {
+          "coste_evitado": 95.0,
+          "lectura": "A",
+          "y_ast": 0.7,
+          "equilibrio_t_p175_E2": 14.1,
+          "equilibrio_t_p149_78_avebiom": 15.6
+        },
+        {
+          "coste_evitado": 95.0,
+          "lectura": "B",
+          "y_ast": 1.0,
+          "equilibrio_t_p175_E2": 10.9,
+          "equilibrio_t_p149_78_avebiom": 12.2
+        },
+        {
+          "coste_evitado": 32.74,
+          "lectura": "A",
+          "y_ast": 0.7,
+          "equilibrio_t_p175_E2": 21.7,
+          "equilibrio_t_p149_78_avebiom": 25.6
+        },
+        {
+          "coste_evitado": 32.74,
+          "lectura": "B",
+          "y_ast": 1.0,
+          "equilibrio_t_p175_E2": 14.9,
+          "equilibrio_t_p149_78_avebiom": 17.5
+        },
+        {
+          "coste_evitado": 0.0,
+          "lectura": "A",
+          "y_ast": 0.7,
+          "equilibrio_t_p175_E2": 30.3,
+          "equilibrio_t_p149_78_avebiom": 38.6
+        },
+        {
+          "coste_evitado": 0.0,
+          "lectura": "B",
+          "y_ast": 1.0,
+          "equilibrio_t_p175_E2": 18.5,
+          "equilibrio_t_p149_78_avebiom": 22.8
+        }
+      ],
+      "fijo_hoja": 5500.0
+    }
+  },
+  "decisiones": [
+    "D1 DECIDIDO (Lázaro, 22-11-2026): personal = coste de oportunidad, caja 0",
+    "D2 partición",
+    "D3 coste evitado",
+    "D4 gestor externo/instalación propia",
+    "D5 lotes",
+    "D6 regla 2–3 %"
+  ],
+  "proximo_paso": "Revisión por Lázaro de este informe antes de cualquier publicación (vía Jefe de gabinete).",
+  "revisiones_externas": {
+    "fecha": "2026-11-22",
+    "revisores": {
+      "Oráculo Mesoscópico": "/workspace/oraculo_tmp/ciclohoja_review/revision.md",
+      "AGs-Core Supervisor": "/workspace/agsgpt/supervision/revision_ciclohoja_2026-11-22.md"
+    },
+    "hallazgos": [
+      {
+        "revisor": "Oráculo Mesoscópico",
+        "hallazgo": "(a) s6_hojas.py mezcla dos estimadores de copa (22,3 ha medida y 22,3/0,229 = 97,38 ha) en un único rango",
+        "veredicto": "CONFIRMADO",
+        "comprobacion": "Código v1.2b L34-35: bajo = CHM ≥ 3 m urbano; alto = mismo valor / (22,9/100) = 97,38 ha; central = punto medio",
+        "cambio": "Escenarios de copa separados, cada uno con su Monte Carlo"
+      },
+      {
+        "revisor": "Oráculo Mesoscópico",
+        "hallazgo": "(b) 17,4–660,2 t combina todos los extremos; no es un P5–P95",
+        "veredicto": "CONFIRMADO",
+        "comprobacion": "rango() multiplicaba copa, caída, H y f mínimos (o máximos) a la vez. Ejemplo v1.2c: copa viaria 10,14 ha → producto de máximos 68,7 t frente a P95 = 41,7 t",
+        "cambio": "Media, P5, P50 y P95 por Monte Carlo (semilla 20261122, n = 1.000.000); los extremos combinados se dejan solo como referencia"
+      },
+      {
+        "revisor": "Oráculo Mesoscópico",
+        "hallazgo": "(c) Redondeo intermedio en L29 y L41",
+        "veredicto": "CONFIRMADO",
+        "comprobacion": "34,9347 → 34,9; 34,9 × 0,5 = 17,45 → round() = 17,4. Sin redondeo intermedio: 17,467 → 17,5. Efecto 0,1 t",
+        "cambio": "Se redondea solo al escribir (4 decimales en JSON)"
+      },
+      {
+        "revisor": "Oráculo Mesoscópico",
+        "hallazgo": "(d) El factor ÷0,229 no está justificado",
+        "veredicto": "CONFIRMADO",
+        "comprobacion": "El 22,9 % es la fracción de puntos OSM urbanos con dosel ≥ 3 m (s5_validacion.py), no un déficit de área. No se ha encontrado fuente que convierta esa tasa en factor de área",
+        "cambio": "Eliminado. Cota alta sustituida por copa CHM ≥ 2 m medida y por una franja viaria ×1,5"
+      },
+      {
+        "revisor": "Oráculo Mesoscópico",
+        "hallazgo": "(e) Las 125,2 ha incluyen pinares cuya hoja no se recoge",
+        "veredicto": "CONFIRMADO, con matiz",
+        "comprobacion": "59,3 ha de las 125,2 ha (CHM ≥ 3 m) están dentro de bosques OSM (natural=wood). Solo 1,5 ha tienen leaf_type=needleleaved; el resto no está etiquetado (incluye la relación «Pineda de Can Camins»). Las 125,2 ha nunca entraron en la hoja recogible",
+        "cambio": "Copa separada en bosque, viario, parque, otro urbano, aeropuerto y resto; los bosques se dan aparte con el coeficiente de Pinus pinea y no son recogibles"
+      },
+      {
+        "revisor": "Oráculo Mesoscópico",
+        "hallazgo": "(f) El equilibrio de 123,64 t solo vale con coste incremental de personal nulo",
+        "veredicto": "CONFIRMADO",
+        "comprobacion": "8.000 / (104,7035 − 40) = 123,64 t. Con personal documento: 900,3 t; con 6 meses: 639,6 t (resultados.json). Además ese equilibrio es del modelo con astilla, que no aplica a la hoja",
+        "cambio": "Se indica junto a cada umbral; P(masa > equilibrio) se calcula con los umbrales del escenario BASE y se advierte"
+      },
+      {
+        "revisor": "Oráculo Mesoscópico",
+        "hallazgo": "Hill et al. 2022: hojarasca secada al aire, no en estufa",
+        "veredicto": "CONFIRMADO",
+        "comprobacion": "Texto del artículo: «Samples were air-dried and weighed»; cesta de 0,21 m² cerca del tronco como proxy de copa",
+        "cambio": "Anotado como riesgo (posible sesgo al alza de la masa fresca); sin corrección numérica por falta de dato"
+      },
+      {
+        "revisor": "Oráculo Mesoscópico / AGs-Core Supervisor",
+        "hallazgo": "La fórmula fresco = seco/(1 − H) es correcta (H en base húmeda)",
+        "veredicto": "CONFIRMADO",
+        "comprobacion": "Mudryk 2021 usa PN-EN ISO 18134-1 (agua / masa húmeda); Pňakovič y Dzurenda 2015 definen W_r y secan a W_r = 0",
+        "cambio": "Sin cambios"
+      },
+      {
+        "revisor": "AGs-Core Supervisor",
+        "hallazgo": "(1) La hoja no puede venderse como astilla (ISO 17225-4: ceniza ≤ 1,5 %; hoja 4,8–13,1 %)",
+        "veredicto": "CONFIRMADO, con matiz",
+        "comprobacion": "TFZ Bayern 2023: A1/A2 ≤ 1,5 % y B1/B2 ≤ 3,0 % de ceniza en base seca, y solo admite madera como origen. Hoja: 4,8–13,1 % (Pňakovič y Dzurenda 2015, abstract); pellet de hoja de plátano 11,15 % (Mudryk 2021). El −1.080 € del revisor se reproduce, pero mantiene s = 0,7 sin coste para ese 70 % y la astilladora",
+        "cambio": "Línea HOJA → compost (s = 0, sin astilladora) y línea PODA LEÑOSA → astilla, separadas en modelo.py"
+      },
+      {
+        "revisor": "AGs-Core Supervisor",
+        "hallazgo": "(2) Aplicar f solo a la copa sobre vía pública",
+        "veredicto": "APLICADO",
+        "comprobacion": "Copa CHM sobre una franja OSM de calles y aceras (semianchura por tipo de vía = SUPUESTO; sensibilidad ×0,67 y ×1,5)",
+        "cambio": "f se aplica solo al viario; parques, patios y bosques se dan como no recogibles"
+      },
+      {
+        "revisor": "AGs-Core Supervisor",
+        "hallazgo": "(3a) Bernal et al. 2003: 562,6 g/m² (plátano 68 %)",
+        "veredicto": "CONFIRMADO",
+        "comprobacion": "Resumen en Crossref: «562.6 ± 10.1 g dry wt m−2, 68 % planetree, 32 % alder». El DOI con resumen es 10.2134/jeq2003.1910; 10.2134/jeq2003.0191 resuelve al mismo título",
+        "cambio": "Usado como techo de sensibilidad (5,626 t/ha), no como base (bosque de ribera cerrado)"
+      },
+      {
+        "revisor": "AGs-Core Supervisor",
+        "hallazgo": "(3b) Santa Regina 2001: Pinus pinea 213 g/m²/año de acícula",
+        "veredicto": "CONFIRMADO",
+        "comprobacion": "Resumen: hojarasca total del pinar de P. pinea 2.400 kg/ha/año, 89 % acícula; la tabla del texto da 213 g/m² para hoja/acícula",
+        "cambio": "Coeficiente superior de bosque 2,13 t/ha"
+      },
+      {
+        "revisor": "AGs-Core Supervisor",
+        "hallazgo": "(3c) Berg et al. 1999: P. pinea 121 g/m²/año (Doñana)",
+        "veredicto": "CONFIRMADO",
+        "comprobacion": "Texto: «from 1 210 kg·ha−1·year−1 at site Donana with stone pine to above 6 600 … in Bretagne»",
+        "cambio": "Coeficiente inferior de bosque 1,21 t/ha"
+      },
+      {
+        "revisor": "AGs-Core Supervisor",
+        "hallazgo": "(4a) Vitoria-Gasteiz 370 t y 750 t; ~41.000 árboles en alcorque",
+        "veredicto": "CONFIRMADO",
+        "comprobacion": "Nota municipal 13-2-2024 (370 t, campaña 2023-24); Europa Press 20-11-2026 (750 t en 2025; 646,8 t a 18-11-2026; 120.000 árboles); Europa Press 23-10-2026 (~41.000 alcorques). Con 120.000 árboles salen 3,1–6,3 kg/árbol: el revisor omitió el 3,1",
+        "cambio": "Escenario por árbol: 9,0–18,3 kg por árbol de calle"
+      },
+      {
+        "revisor": "AGs-Core Supervisor",
+        "hallazgo": "(4b) Madrid 4.076 t y 254.849 árboles de alineación (≈16 kg/árbol)",
+        "veredicto": "PARCIAL",
+        "comprobacion": "4.076 t de la campaña 2023-24 confirmadas (Madridiario 7-11-2024). Los 254.849 árboles NO se han podido verificar: PENDIENTE. diario.madrid.es (24-11-2022) da «cerca de 300.000 árboles en sus calles», lo que sale a ≈13,6 kg/árbol (años distintos, aproximado)",
+        "cambio": "Solo referencia; no entra en el Monte Carlo"
+      },
+      {
+        "revisor": "AGs-Core Supervisor",
+        "hallazgo": "(4c) Valladolid ≈1.400 t",
+        "veredicto": "PENDIENTE",
+        "comprobacion": "No comprobado",
+        "cambio": "Ninguno"
+      },
+      {
+        "revisor": "AGs-Core Supervisor",
+        "hallazgo": "(5) El coste evitado de 95 €/t no tiene fuente y las 300 t no tienen unidad",
+        "veredicto": "CONFIRMADO",
+        "comprobacion": "inputs.yaml: fuente «memoria v2.1 … línea base no documentada»; masa_base_t «t/temporada» sin base fresca o seca",
+        "cambio": "Marcado como SIN FUENTE y SIN DEFINIR en inputs.yaml y verificacion.md"
+      },
+      {
+        "revisor": "AGs-Core Supervisor",
+        "hallazgo": "E-9: sin astilla, con 95 €/t, equilibrio ≈ 194 t; con 32,74 €/t no hay",
+        "veredicto": "PARCIAL",
+        "comprobacion": "Se reproduce con s = 0,7. Con la hoja entera a compost (s = 0): 608,1 t con tarifa Ecoparc 51,40 €/t (E2, sin fuente) o 198,5 t con 32,74 €/t (AMB). Con 32,74 o 0 €/t de coste evitado no hay equilibrio (confirmado)",
+        "cambio": "Tabla de la línea hoja en informe.md"
+      },
+      {
+        "revisor": "AGs-Core Supervisor",
+        "hallazgo": "E-2: cota alta de 50 ha; E-3: Monte Carlo sorteando la copa",
+        "veredicto": "NO ADOPTADO",
+        "comprobacion": "El revisor marca los 50 ha como supuesto ilustrativo; sortear la copa vuelve a mezclar estimadores",
+        "cambio": "Se usan copas medidas (CHM ≥ 3 m y ≥ 2 m) por escenario"
+      },
+      {
+        "revisor": "AGs-Core Supervisor",
+        "hallazgo": "E-7: la hoja barrida puede tener más humedad que la de las fuentes",
+        "veredicto": "PLAUSIBLE, PENDIENTE",
+        "comprobacion": "Las fuentes miden hoja limpia (lonas en Zvolen; rastrillado tras una semana seca en Cracovia). Pňakovič y Dzurenda indican además +1,3–1,9 % de ceniza por polvo con barredora",
+        "cambio": "Medir en el piloto"
+      }
+    ]
+  }
+}

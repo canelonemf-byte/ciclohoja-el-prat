@@ -1,0 +1,149 @@
+{
+ "fecha": "2026-11-22",
+ "revisores": {
+  "Oráculo Mesoscópico": "/workspace/oraculo_tmp/ciclohoja_review/revision.md",
+  "AGs-Core Supervisor": "/workspace/agsgpt/supervision/revision_ciclohoja_2026-11-22.md"
+ },
+ "hallazgos": [
+  {
+   "revisor": "Oráculo Mesoscópico",
+   "hallazgo": "(a) s6_hojas.py mezcla dos estimadores de copa (22,3 ha medida y 22,3/0,229 = 97,38 ha) en un único rango",
+   "veredicto": "CONFIRMADO",
+   "comprobacion": "Código v1.2b L34-35: bajo = CHM ≥ 3 m urbano; alto = mismo valor / (22,9/100) = 97,38 ha; central = punto medio",
+   "cambio": "Escenarios de copa separados, cada uno con su Monte Carlo"
+  },
+  {
+   "revisor": "Oráculo Mesoscópico",
+   "hallazgo": "(b) 17,4–660,2 t combina todos los extremos; no es un P5–P95",
+   "veredicto": "CONFIRMADO",
+   "comprobacion": "rango() multiplicaba copa, caída, H y f mínimos (o máximos) a la vez. Ejemplo v1.2c: copa viaria 10,14 ha → producto de máximos 68,7 t frente a P95 = 41,7 t",
+   "cambio": "Media, P5, P50 y P95 por Monte Carlo (semilla 20261122, n = 1.000.000); los extremos combinados se dejan solo como referencia"
+  },
+  {
+   "revisor": "Oráculo Mesoscópico",
+   "hallazgo": "(c) Redondeo intermedio en L29 y L41",
+   "veredicto": "CONFIRMADO",
+   "comprobacion": "34,9347 → 34,9; 34,9 × 0,5 = 17,45 → round() = 17,4. Sin redondeo intermedio: 17,467 → 17,5. Efecto 0,1 t",
+   "cambio": "Se redondea solo al escribir (4 decimales en JSON)"
+  },
+  {
+   "revisor": "Oráculo Mesoscópico",
+   "hallazgo": "(d) El factor ÷0,229 no está justificado",
+   "veredicto": "CONFIRMADO",
+   "comprobacion": "El 22,9 % es la fracción de puntos OSM urbanos con dosel ≥ 3 m (s5_validacion.py), no un déficit de área. No se ha encontrado fuente que convierta esa tasa en factor de área",
+   "cambio": "Eliminado. Cota alta sustituida por copa CHM ≥ 2 m medida y por una franja viaria ×1,5"
+  },
+  {
+   "revisor": "Oráculo Mesoscópico",
+   "hallazgo": "(e) Las 125,2 ha incluyen pinares cuya hoja no se recoge",
+   "veredicto": "CONFIRMADO, con matiz",
+   "comprobacion": "59,3 ha de las 125,2 ha (CHM ≥ 3 m) están dentro de bosques OSM (natural=wood). Solo 1,5 ha tienen leaf_type=needleleaved; el resto no está etiquetado (incluye la relación «Pineda de Can Camins»). Las 125,2 ha nunca entraron en la hoja recogible",
+   "cambio": "Copa separada en bosque, viario, parque, otro urbano, aeropuerto y resto; los bosques se dan aparte con el coeficiente de Pinus pinea y no son recogibles"
+  },
+  {
+   "revisor": "Oráculo Mesoscópico",
+   "hallazgo": "(f) El equilibrio de 123,64 t solo vale con coste incremental de personal nulo",
+   "veredicto": "CONFIRMADO",
+   "comprobacion": "8.000 / (104,7035 − 40) = 123,64 t. Con personal documento: 900,3 t; con 6 meses: 639,6 t (resultados.json). Además ese equilibrio es del modelo con astilla, que no aplica a la hoja",
+   "cambio": "Se indica junto a cada umbral; P(masa > equilibrio) se calcula con los umbrales del escenario BASE y se advierte"
+  },
+  {
+   "revisor": "Oráculo Mesoscópico",
+   "hallazgo": "Hill et al. 2022: hojarasca secada al aire, no en estufa",
+   "veredicto": "CONFIRMADO",
+   "comprobacion": "Texto del artículo: «Samples were air-dried and weighed»; cesta de 0,21 m² cerca del tronco como proxy de copa",
+   "cambio": "Anotado como riesgo (posible sesgo al alza de la masa fresca); sin corrección numérica por falta de dato"
+  },
+  {
+   "revisor": "Oráculo Mesoscópico / AGs-Core Supervisor",
+   "hallazgo": "La fórmula fresco = seco/(1 − H) es correcta (H en base húmeda)",
+   "veredicto": "CONFIRMADO",
+   "comprobacion": "Mudryk 2021 usa PN-EN ISO 18134-1 (agua / masa húmeda); Pňakovič y Dzurenda 2015 definen W_r y secan a W_r = 0",
+   "cambio": "Sin cambios"
+  },
+  {
+   "revisor": "AGs-Core Supervisor",
+   "hallazgo": "(1) La hoja no puede venderse como astilla (ISO 17225-4: ceniza ≤ 1,5 %; hoja 4,8–13,1 %)",
+   "veredicto": "CONFIRMADO, con matiz",
+   "comprobacion": "TFZ Bayern 2023: A1/A2 ≤ 1,5 % y B1/B2 ≤ 3,0 % de ceniza en base seca, y solo admite madera como origen. Hoja: 4,8–13,1 % (Pňakovič y Dzurenda 2015, abstract); pellet de hoja de plátano 11,15 % (Mudryk 2021). El −1.080 € del revisor se reproduce, pero mantiene s = 0,7 sin coste para ese 70 % y la astilladora",
+   "cambio": "Línea HOJA → compost (s = 0, sin astilladora) y línea PODA LEÑOSA → astilla, separadas en modelo.py"
+  },
+  {
+   "revisor": "AGs-Core Supervisor",
+   "hallazgo": "(2) Aplicar f solo a la copa sobre vía pública",
+   "veredicto": "APLICADO",
+   "comprobacion": "Copa CHM sobre una franja OSM de calles y aceras (semianchura por tipo de vía = SUPUESTO; sensibilidad ×0,67 y ×1,5)",
+   "cambio": "f se aplica solo al viario; parques, patios y bosques se dan como no recogibles"
+  },
+  {
+   "revisor": "AGs-Core Supervisor",
+   "hallazgo": "(3a) Bernal et al. 2003: 562,6 g/m² (plátano 68 %)",
+   "veredicto": "CONFIRMADO",
+   "comprobacion": "Resumen en Crossref: «562.6 ± 10.1 g dry wt m−2, 68 % planetree, 32 % alder». El DOI con resumen es 10.2134/jeq2003.1910; 10.2134/jeq2003.0191 resuelve al mismo título",
+   "cambio": "Usado como techo de sensibilidad (5,626 t/ha), no como base (bosque de ribera cerrado)"
+  },
+  {
+   "revisor": "AGs-Core Supervisor",
+   "hallazgo": "(3b) Santa Regina 2001: Pinus pinea 213 g/m²/año de acícula",
+   "veredicto": "CONFIRMADO",
+   "comprobacion": "Resumen: hojarasca total del pinar de P. pinea 2.400 kg/ha/año, 89 % acícula; la tabla del texto da 213 g/m² para hoja/acícula",
+   "cambio": "Coeficiente superior de bosque 2,13 t/ha"
+  },
+  {
+   "revisor": "AGs-Core Supervisor",
+   "hallazgo": "(3c) Berg et al. 1999: P. pinea 121 g/m²/año (Doñana)",
+   "veredicto": "CONFIRMADO",
+   "comprobacion": "Texto: «from 1 210 kg·ha−1·year−1 at site Donana with stone pine to above 6 600 … in Bretagne»",
+   "cambio": "Coeficiente inferior de bosque 1,21 t/ha"
+  },
+  {
+   "revisor": "AGs-Core Supervisor",
+   "hallazgo": "(4a) Vitoria-Gasteiz 370 t y 750 t; ~41.000 árboles en alcorque",
+   "veredicto": "CONFIRMADO",
+   "comprobacion": "Nota municipal 13-2-2024 (370 t, campaña 2023-24); Europa Press 20-11-2026 (750 t en 2025; 646,8 t a 18-11-2026; 120.000 árboles); Europa Press 23-10-2026 (~41.000 alcorques). Con 120.000 árboles salen 3,1–6,3 kg/árbol: el revisor omitió el 3,1",
+   "cambio": "Escenario por árbol: 9,0–18,3 kg por árbol de calle"
+  },
+  {
+   "revisor": "AGs-Core Supervisor",
+   "hallazgo": "(4b) Madrid 4.076 t y 254.849 árboles de alineación (≈16 kg/árbol)",
+   "veredicto": "PARCIAL",
+   "comprobacion": "4.076 t de la campaña 2023-24 confirmadas (Madridiario 7-11-2024). Los 254.849 árboles NO se han podido verificar: PENDIENTE. diario.madrid.es (24-11-2022) da «cerca de 300.000 árboles en sus calles», lo que sale a ≈13,6 kg/árbol (años distintos, aproximado)",
+   "cambio": "Solo referencia; no entra en el Monte Carlo"
+  },
+  {
+   "revisor": "AGs-Core Supervisor",
+   "hallazgo": "(4c) Valladolid ≈1.400 t",
+   "veredicto": "PENDIENTE",
+   "comprobacion": "No comprobado",
+   "cambio": "Ninguno"
+  },
+  {
+   "revisor": "AGs-Core Supervisor",
+   "hallazgo": "(5) El coste evitado de 95 €/t no tiene fuente y las 300 t no tienen unidad",
+   "veredicto": "CONFIRMADO",
+   "comprobacion": "inputs.yaml: fuente «memoria v2.1 … línea base no documentada»; masa_base_t «t/temporada» sin base fresca o seca",
+   "cambio": "Marcado como SIN FUENTE y SIN DEFINIR en inputs.yaml y verificacion.md"
+  },
+  {
+   "revisor": "AGs-Core Supervisor",
+   "hallazgo": "E-9: sin astilla, con 95 €/t, equilibrio ≈ 194 t; con 32,74 €/t no hay",
+   "veredicto": "PARCIAL",
+   "comprobacion": "Se reproduce con s = 0,7. Con la hoja entera a compost (s = 0): 608,1 t con tarifa Ecoparc 51,40 €/t (E2, sin fuente) o 198,5 t con 32,74 €/t (AMB). Con 32,74 o 0 €/t de coste evitado no hay equilibrio (confirmado)",
+   "cambio": "Tabla de la línea hoja en informe.md"
+  },
+  {
+   "revisor": "AGs-Core Supervisor",
+   "hallazgo": "E-2: cota alta de 50 ha; E-3: Monte Carlo sorteando la copa",
+   "veredicto": "NO ADOPTADO",
+   "comprobacion": "El revisor marca los 50 ha como supuesto ilustrativo; sortear la copa vuelve a mezclar estimadores",
+   "cambio": "Se usan copas medidas (CHM ≥ 3 m y ≥ 2 m) por escenario"
+  },
+  {
+   "revisor": "AGs-Core Supervisor",
+   "hallazgo": "E-7: la hoja barrida puede tener más humedad que la de las fuentes",
+   "veredicto": "PLAUSIBLE, PENDIENTE",
+   "comprobacion": "Las fuentes miden hoja limpia (lonas en Zvolen; rastrillado tras una semana seca en Cracovia). Pňakovič y Dzurenda indican además +1,3–1,9 % de ceniza por polvo con barredora",
+   "cambio": "Medir en el piloto"
+  }
+ ]
+}
